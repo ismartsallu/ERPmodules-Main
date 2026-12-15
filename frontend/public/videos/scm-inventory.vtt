@@ -1,0 +1,113 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.062
+Once goods are in the warehouse, the store team moves them every day: into stock, out to users, and between locations and warehouses.
+
+00:00:09.062 --> 00:00:14.582
+In this video we see how each movement is recorded and how to find what is where.
+
+00:00:14.582 --> 00:00:18.806
+We are signed in as Tariq, the storekeeper at Al Noor Trading.
+
+00:00:19.706 --> 00:00:23.922
+All manual stock movements start on the transactions page.
+
+00:00:23.922 --> 00:00:26.685
+First pick the warehouse, here Riyadh.
+
+00:00:26.685 --> 00:00:35.190
+A miscellaneous receipt brings in stock that did not come on a purchase order, such as a found item or a free sample.
+
+00:00:35.190 --> 00:00:41.296
+Choose the item, here A4 copy paper, and the page shows how much is already on hand.
+
+00:00:41.296 --> 00:00:47.256
+Then enter the quantity, the sub-inventory and locator, and a reason, and post it.
+
+00:00:48.156 --> 00:00:55.353
+A miscellaneous issue takes stock out, for example paper given to the office, and charges it to an expense account.
+
+00:00:55.353 --> 00:01:10.246
+The other tabs move stock: a sub-inventory transfer moves it between areas of the same warehouse, a direct org transfer moves it to another warehouse at once, and an in-transit shipment sends it on a truck to be received at the other end.
+
+00:01:11.146 --> 00:01:14.937
+The on-hand inquiry shows what is in stock right now.
+
+00:01:14.937 --> 00:01:26.664
+For each item you see the sub-inventory and locator, the lot and expiry, the quantity, how much is reserved, what is still available, and its value at average cost.
+
+00:01:26.664 --> 00:01:31.312
+Group by item or sub-inventory for totals, or filter by category.
+
+00:01:32.212 --> 00:01:38.644
+Items under lot control, like hand sanitiser and drinking water, are tracked lot by lot.
+
+00:01:38.644 --> 00:01:45.222
+Each lot shows its expiry date, how many days are left, its status and where it is stored.
+
+00:01:45.222 --> 00:01:51.069
+This sanitiser lot expired in September, so it should be blocked or written off.
+
+00:01:51.069 --> 00:01:54.943
+Switch to serials to trace individual serial numbers.
+
+00:01:55.843 --> 00:02:04.839
+Every movement, whether a receipt, an issue, a transfer, a sales shipment or a customer return, lands in material transactions.
+
+00:02:04.839 --> 00:02:13.481
+Each line has the quantity, the unit cost and value, the source document, and a link to the accounting journal it created.
+
+00:02:13.481 --> 00:02:17.944
+This is where you answer the question, where did this stock go.
+
+00:02:18.844 --> 00:02:25.986
+A reservation holds stock for a specific demand, usually a customer sales order, so nobody else can issue it.
+
+00:02:25.986 --> 00:02:31.489
+Here eighty bearings and five motors are reserved for one sales order due this week.
+
+00:02:31.489 --> 00:02:36.600
+Reserved quantities are taken off the available figure in the on-hand inquiry.
+
+00:02:37.500 --> 00:02:45.674
+A move order is a request to move stock inside the warehouse, for example to refill the receiving dock from the main store.
+
+00:02:45.674 --> 00:02:50.192
+It can be raised by hand or created by a min-max run, like this one.
+
+00:02:51.092 --> 00:02:57.199
+Each line names the item, the quantity, the sub-inventory it comes from and where it goes.
+
+00:02:57.199 --> 00:03:01.202
+Here stock moves from the main store to the receiving dock.
+
+00:03:01.202 --> 00:03:06.834
+Once the move order is approved, the store picks the stock and transacts each line.
+
+00:03:07.734 --> 00:03:15.267
+When one warehouse asks another for stock through an internal requisition, the supplying warehouse ships it from this page.
+
+00:03:15.267 --> 00:03:21.147
+The goods travel in transit until the receiving warehouse confirms them under receive shipments.
+
+00:03:21.147 --> 00:03:23.780
+Right now nothing is waiting to be shipped.
+
+00:03:24.680 --> 00:03:29.185
+Finally, item cost shows what each item is worth in each cost pool.
+
+00:03:29.185 --> 00:03:36.648
+Costs are weighted averages: every receipt at a new price moves the average, and the history lists each change.
+
+00:03:36.648 --> 00:03:43.707
+A4 paper came in at eleven riyals fifty, and now averages a little over twelve riyals in the Riyadh pool.
+
+00:03:43.707 --> 00:03:49.220
+Issues and transfers are valued at this cost, and that is what reaches the ledger.
+
+00:03:50.120 --> 00:03:53.254
+That is how stock moves through the warehouse.
+
+00:03:53.254 --> 00:03:59.113
+Next, we count it in a physical inventory and let min-max planning refill the shelves.
+

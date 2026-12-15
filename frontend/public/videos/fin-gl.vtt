@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.987
+This video follows the general ledger of Al Noor Trading from start to finish.
+
+00:00:04.987 --> 00:00:16.049
+We look at the chart of accounts, journals from every module, a manual journal from entry to approval, recurring journals, and finally the trial balance and account inquiry.
+
+00:00:16.049 --> 00:00:19.245
+We are signed in as Noura, the company accountant.
+
+00:00:20.145 --> 00:00:23.372
+Everything starts with the chart of accounts.
+
+00:00:23.372 --> 00:00:32.477
+Al Noor Trading uses one chart with six segments: company, cost centre, natural account, sub-account, project and intercompany.
+
+00:00:32.477 --> 00:00:41.726
+Each journal line is posted to a combination of these segments, so the same expense can be reported by cost centre or by project.
+
+00:00:42.626 --> 00:00:45.957
+The journals page lists every journal in the ledger.
+
+00:00:45.957 --> 00:00:56.207
+Most are created automatically: payroll, receivables, payables and inventory each post their own journals, and the source column shows where each one came from.
+
+00:00:56.207 --> 00:00:59.922
+We have folded the menu away to give the tables more room.
+
+00:01:00.822 --> 00:01:09.562
+Filter the source to manual to see the journals entered by hand, such as accruals, reclassifications and monthly depreciation.
+
+00:01:09.562 --> 00:01:18.024
+The status column tells the story of each one: still a draft, approved, rejected by the approver, or posted to the ledger.
+
+00:01:18.924 --> 00:01:22.184
+To enter a journal by hand, click New journal.
+
+00:01:22.184 --> 00:01:27.925
+Choose the ledger, the period and the accounting date, then give it a clear name.
+
+00:01:27.925 --> 00:01:33.171
+Here we start an accrual for November utilities, in the accruals category.
+
+00:01:33.171 --> 00:01:37.565
+Because the bill will arrive next month, we tick auto-reverse.
+
+00:01:38.465 --> 00:01:43.411
+On the lines, pick an account for each line and enter a debit or a credit.
+
+00:01:43.411 --> 00:01:49.960
+The totals row checks that debits equal credits, and a journal can only be saved when it balances.
+
+00:01:49.960 --> 00:01:53.502
+After saving, the accountant submits it for approval.
+
+00:01:54.402 --> 00:01:58.595
+Here is a submitted journal for prepaid insurance amortisation.
+
+00:01:58.595 --> 00:02:02.721
+Its lines balance at three hundred and eighty thousand riyals.
+
+00:02:02.721 --> 00:02:06.848
+The approval history shows it is waiting for Mohammed Qureshi.
+
+00:02:06.848 --> 00:02:11.373
+Once he approves, the journal can be posted and the balances update.
+
+00:02:12.273 --> 00:02:17.813
+This September accrual for the audit fee and utilities was posted with auto-reverse ticked.
+
+00:02:17.813 --> 00:02:23.961
+The system created the reversing journal in the next period, and the link at the top takes you to it.
+
+00:02:23.961 --> 00:02:27.675
+That way the accrual drops out when the real invoice arrives.
+
+00:02:28.575 --> 00:02:32.470
+Entries that repeat every month are kept as recurring templates.
+
+00:02:32.470 --> 00:02:39.957
+This one books the monthly rent for head office, the warehouse and Jeddah, one hundred and twenty thousand riyals in total.
+
+00:02:39.957 --> 00:02:45.496
+Each month the accountant clicks Generate to create that month's journal from the template.
+
+00:02:46.396 --> 00:02:48.948
+At month end, run the trial balance.
+
+00:02:48.948 --> 00:02:53.343
+Choose the ledger and the period, here October, and click Run.
+
+00:02:53.343 --> 00:03:00.644
+Every account shows its opening balance, the debits and credits for the period, and the ending balance.
+
+00:03:00.644 --> 00:03:03.337
+You can export it to Excel for review.
+
+00:03:04.237 --> 00:03:08.900
+Account inquiry shows one account month by month, next to its budget.
+
+00:03:08.900 --> 00:03:15.321
+For the head office rent account, sixty thousand riyals was booked every month up to September.
+
+00:03:15.321 --> 00:03:22.214
+October has no rent yet, which tells us the recurring journal still needs to be generated for October.
+
+00:03:23.114 --> 00:03:28.434
+Click journal lines on any month to drill down to the journals behind the balance.
+
+00:03:28.434 --> 00:03:32.132
+For September, the rent came from the recurring template.
+
+00:03:32.132 --> 00:03:35.701
+Open the journal to see its lines and approval history.
+
+00:03:36.601 --> 00:03:48.878
+That is the general ledger cycle: journals arrive from every module, manual entries are approved and posted, accruals reverse, and the trial balance and account inquiry confirm the result.
+
+00:03:48.878 --> 00:03:52.992
+Next, see how budgets and funds control keep spending in check.
+

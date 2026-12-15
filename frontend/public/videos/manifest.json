@@ -1,0 +1,1233 @@
+{
+ "playlists": [
+  {
+   "id": "everyone",
+   "role": "Everyone",
+   "description": "Start here: the basics every user needs, and your own employee portal.",
+   "videos": [
+    "getting-started",
+    "hr-self-service"
+   ]
+  },
+  {
+   "id": "admin",
+   "role": "Administrator",
+   "description": "Company structure, users and roles, approval rules and setup.",
+   "videos": [
+    "getting-started",
+    "admin-setup",
+    "fin-gl",
+    "fin-close"
+   ]
+  },
+  {
+   "id": "fin-manager",
+   "role": "Finance manager",
+   "description": "Ledger, budgets, payables, cash, receivables, tax and period close, plus payroll approval.",
+   "videos": [
+    "getting-started",
+    "fin-gl",
+    "fin-budgets",
+    "fin-payables",
+    "fin-cash",
+    "fin-receivables",
+    "fin-tax-zatca",
+    "fin-close",
+    "hr-payroll"
+   ]
+  },
+  {
+   "id": "accountant",
+   "role": "Accountant",
+   "description": "Day-to-day journals, supplier invoices and bank reconciliation.",
+   "videos": [
+    "getting-started",
+    "fin-gl",
+    "fin-payables",
+    "fin-cash",
+    "hr-self-service"
+   ]
+  },
+  {
+   "id": "sales",
+   "role": "Sales & receivables",
+   "description": "From customer order to shipment, invoice, e-invoicing and collection.",
+   "videos": [
+    "getting-started",
+    "scm-sales-orders",
+    "fin-receivables",
+    "fin-tax-zatca"
+   ]
+  },
+  {
+   "id": "buyer",
+   "role": "Buyer",
+   "description": "Requisitions, quotations, purchase orders, receiving and the item master.",
+   "videos": [
+    "getting-started",
+    "scm-procurement",
+    "scm-receiving",
+    "scm-items"
+   ]
+  },
+  {
+   "id": "storekeeper",
+   "role": "Storekeeper",
+   "description": "Receiving, stock movements, counts and replenishment.",
+   "videos": [
+    "getting-started",
+    "scm-receiving",
+    "scm-inventory",
+    "scm-counts-minmax",
+    "scm-items"
+   ]
+  },
+  {
+   "id": "hr",
+   "role": "HR officer",
+   "description": "Employees, time and leave, payroll, end of service and WPS.",
+   "videos": [
+    "getting-started",
+    "hr-employees",
+    "hr-time-leave",
+    "hr-payroll",
+    "hr-end-of-service",
+    "hr-self-service"
+   ]
+  }
+ ],
+ "videos": {
+  "admin-setup": {
+   "id": "admin-setup",
+   "title": "Administration and setup",
+   "module": "Administration",
+   "summary": "Set up the company structure, ledger and calendar, give users roles with the right scope, define approval limits and rules, and configure numbering, lookups and custom fields.",
+   "duration": 250.2,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Setting up the company"
+    },
+    {
+     "t": 16.34,
+     "title": "Legal entities"
+    },
+    {
+     "t": 34.26,
+     "title": "Fiscal calendar"
+    },
+    {
+     "t": 48.99,
+     "title": "The ledger"
+    },
+    {
+     "t": 62.48,
+     "title": "Operating units"
+    },
+    {
+     "t": 78.34,
+     "title": "Users"
+    },
+    {
+     "t": 92.5,
+     "title": "Roles and scope"
+    },
+    {
+     "t": 109.93,
+     "title": "Roles and permissions"
+    },
+    {
+     "t": 129.81,
+     "title": "Approval limits"
+    },
+    {
+     "t": 152.86,
+     "title": "Approval rules"
+    },
+    {
+     "t": 169.27,
+     "title": "Document sequences"
+    },
+    {
+     "t": 195.84,
+     "title": "Lookups"
+    },
+    {
+     "t": 217.71,
+     "title": "Custom fields"
+    },
+    {
+     "t": 234.69,
+     "title": "Ready for business"
+    }
+   ]
+  },
+  "fin-budgets": {
+   "id": "fin-budgets",
+   "title": "Budgets and funds control",
+   "module": "Budgets",
+   "summary": "Set up a budget version, enter the budget by month, decide which accounts are controlled, check funds available, move budget with a transfer, and compare budget with actual.",
+   "duration": 214.4,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Budgets and funds control"
+    },
+    {
+     "t": 20.12,
+     "title": "Budget versions"
+    },
+    {
+     "t": 42.08,
+     "title": "Enter the budget by month"
+    },
+    {
+     "t": 61.3,
+     "title": "Budget controls"
+    },
+    {
+     "t": 82.82,
+     "title": "Funds available"
+    },
+    {
+     "t": 107.58,
+     "title": "Advisory control"
+    },
+    {
+     "t": 128.44,
+     "title": "Budget transfers"
+    },
+    {
+     "t": 147.56,
+     "title": "Request a transfer"
+    },
+    {
+     "t": 162.85,
+     "title": "Budget against actual"
+    },
+    {
+     "t": 182.46,
+     "title": "Budget vs actual report"
+    },
+    {
+     "t": 197.75,
+     "title": "Spend to plan"
+    }
+   ]
+  },
+  "fin-cash": {
+   "id": "fin-cash",
+   "title": "Cash management: banks, statements and reconciliation",
+   "module": "Cash Management",
+   "summary": "Set up banks and bank accounts, load a bank statement, reconcile it against payments and journals, move money between accounts, and check the cash position.",
+   "duration": 204.1,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Banks, statements and reconciliation"
+    },
+    {
+     "t": 20.89,
+     "title": "Banks"
+    },
+    {
+     "t": 34.47,
+     "title": "Bank accounts"
+    },
+    {
+     "t": 54.22,
+     "title": "Bank statements"
+    },
+    {
+     "t": 75.7,
+     "title": "The reconciliation workbench"
+    },
+    {
+     "t": 93.13,
+     "title": "Matched to a payment"
+    },
+    {
+     "t": 112.9,
+     "title": "Bank charges as external items"
+    },
+    {
+     "t": 131.58,
+     "title": "Bank transfers"
+    },
+    {
+     "t": 150.43,
+     "title": "Cash position"
+    },
+    {
+     "t": 173.36,
+     "title": "Payments waiting to clear"
+    },
+    {
+     "t": 189.66,
+     "title": "Books and bank in step"
+    }
+   ]
+  },
+  "fin-close": {
+   "id": "fin-close",
+   "title": "Month-end close",
+   "module": "General Ledger",
+   "summary": "Close the month in order: payables and receivables periods, the AR close checks and reconciliation to the ledger, inventory periods, then the trial balance and reports.",
+   "duration": 206.0,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Closing the month"
+    },
+    {
+     "t": 19.56,
+     "title": "Accounting periods"
+    },
+    {
+     "t": 39.6,
+     "title": "Close payables first"
+    },
+    {
+     "t": 55.64,
+     "title": "AR period close checks"
+    },
+    {
+     "t": 76.91,
+     "title": "FX revaluation"
+    },
+    {
+     "t": 98.3,
+     "title": "AR to GL reconciliation"
+    },
+    {
+     "t": 120.2,
+     "title": "Inventory periods"
+    },
+    {
+     "t": 137.14,
+     "title": "Journals in the ledger"
+    },
+    {
+     "t": 159.82,
+     "title": "Trial balance"
+    },
+    {
+     "t": 177.2,
+     "title": "The report catalog"
+    },
+    {
+     "t": 193.4,
+     "title": "Close the ledger"
+    }
+   ]
+  },
+  "fin-gl": {
+   "id": "fin-gl",
+   "title": "General Ledger: from journal to trial balance",
+   "module": "General Ledger",
+   "summary": "The chart of accounts, journals from every module, entering and approving a manual journal, accruals that reverse, recurring journals, the trial balance and account inquiry.",
+   "duration": 233.9,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "From journal to trial balance"
+    },
+    {
+     "t": 20.15,
+     "title": "Chart of accounts"
+    },
+    {
+     "t": 42.63,
+     "title": "Journals from every module"
+    },
+    {
+     "t": 60.82,
+     "title": "Manual journals"
+    },
+    {
+     "t": 78.92,
+     "title": "Enter a new journal"
+    },
+    {
+     "t": 98.47,
+     "title": "Journal lines"
+    },
+    {
+     "t": 114.4,
+     "title": "Waiting for approval"
+    },
+    {
+     "t": 132.27,
+     "title": "Accruals reverse themselves"
+    },
+    {
+     "t": 148.57,
+     "title": "Recurring journals"
+    },
+    {
+     "t": 166.4,
+     "title": "Trial balance"
+    },
+    {
+     "t": 184.24,
+     "title": "Account inquiry"
+    },
+    {
+     "t": 203.11,
+     "title": "Drill down to the journal"
+    },
+    {
+     "t": 216.6,
+     "title": "Close the month with confidence"
+    }
+   ]
+  },
+  "fin-payables": {
+   "id": "fin-payables",
+   "title": "Payables: from supplier invoice to payment",
+   "module": "Payables",
+   "summary": "Enter and match a supplier invoice to the purchase order and receipt, resolve holds, select invoices to pay, run a payment batch, and follow up with aging and the supplier statement.",
+   "duration": 266.0,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "From supplier invoice to payment"
+    },
+    {
+     "t": 21.7,
+     "title": "Supplier invoices"
+    },
+    {
+     "t": 39.64,
+     "title": "Open an invoice"
+    },
+    {
+     "t": 59.87,
+     "title": "Matched to the order"
+    },
+    {
+     "t": 80.43,
+     "title": "Why it is on hold"
+    },
+    {
+     "t": 99.02,
+     "title": "Accounting"
+    },
+    {
+     "t": 113.41,
+     "title": "Invoice holds"
+    },
+    {
+     "t": 133.85,
+     "title": "Payables to pay"
+    },
+    {
+     "t": 154.09,
+     "title": "Payment batches"
+    },
+    {
+     "t": 172.71,
+     "title": "Inside a batch"
+    },
+    {
+     "t": 188.71,
+     "title": "Payments"
+    },
+    {
+     "t": 208.26,
+     "title": "AP aging"
+    },
+    {
+     "t": 226.97,
+     "title": "Supplier statement"
+    },
+    {
+     "t": 248.71,
+     "title": "Pay the right amount, on time"
+    }
+   ]
+  },
+  "fin-receivables": {
+   "id": "fin-receivables",
+   "title": "Receivables: from invoice to cash",
+   "module": "Receivables",
+   "summary": "Set up customers, raise invoices and credit memos, record and apply receipts, then chase overdue balances with the aging, the collector worklist, disputes and dunning.",
+   "duration": 224.6,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "From invoice to cash"
+    },
+    {
+     "t": 14.69,
+     "title": "Customers"
+    },
+    {
+     "t": 28.74,
+     "title": "The customer record"
+    },
+    {
+     "t": 46.33,
+     "title": "Invoices and memos"
+    },
+    {
+     "t": 61.83,
+     "title": "An invoice"
+    },
+    {
+     "t": 82.29,
+     "title": "Receipts"
+    },
+    {
+     "t": 99.23,
+     "title": "Applying cash"
+    },
+    {
+     "t": 116.39,
+     "title": "AR aging"
+    },
+    {
+     "t": 130.33,
+     "title": "The customer account"
+    },
+    {
+     "t": 145.03,
+     "title": "Collector worklist"
+    },
+    {
+     "t": 161.86,
+     "title": "Disputes"
+    },
+    {
+     "t": 179.14,
+     "title": "Dunning runs"
+    },
+    {
+     "t": 194.75,
+     "title": "The AR dashboard"
+    },
+    {
+     "t": 208.72,
+     "title": "Closing the receivables month"
+    }
+   ]
+  },
+  "fin-tax-zatca": {
+   "id": "fin-tax-zatca",
+   "title": "Tax and ZATCA e-invoicing",
+   "module": "Tax",
+   "summary": "Set up VAT and withholding tax codes and rates, check a calculation, and prepare ZATCA phase two e-invoicing: seller details, EGS devices and the e-invoice document log.",
+   "duration": 189.5,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Tax and ZATCA e-invoicing"
+    },
+    {
+     "t": 17.49,
+     "title": "Tax codes"
+    },
+    {
+     "t": 38.9,
+     "title": "VAT rates"
+    },
+    {
+     "t": 56.88,
+     "title": "Withholding tax rates"
+    },
+    {
+     "t": 76.18,
+     "title": "Tax calculator"
+    },
+    {
+     "t": 93.57,
+     "title": "Standard or simplified"
+    },
+    {
+     "t": 111.13,
+     "title": "ZATCA seller details"
+    },
+    {
+     "t": 132.29,
+     "title": "EGS devices"
+    },
+    {
+     "t": 152.11,
+     "title": "E-invoice documents"
+    },
+    {
+     "t": 174.12,
+     "title": "Tax at month end"
+    }
+   ]
+  },
+  "getting-started": {
+   "id": "getting-started",
+   "title": "Getting started with ERP Modules",
+   "module": "Getting started",
+   "summary": "Sign in, find your way around the dashboard and menu, search, handle approvals and notifications, and run reports.",
+   "duration": 146.0,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Getting started with ERP Modules"
+    },
+    {
+     "t": 19.22,
+     "title": "Your dashboard"
+    },
+    {
+     "t": 35.77,
+     "title": "The menu"
+    },
+    {
+     "t": 51.64,
+     "title": "Search anything"
+    },
+    {
+     "t": 64.44,
+     "title": "My approvals"
+    },
+    {
+     "t": 78.98,
+     "title": "Approve, reject or delegate"
+    },
+    {
+     "t": 93.3,
+     "title": "Notifications"
+    },
+    {
+     "t": 107.98,
+     "title": "Reports"
+    },
+    {
+     "t": 122.68,
+     "title": "My Portal"
+    },
+    {
+     "t": 135.02,
+     "title": "Pick your playlist"
+    }
+   ]
+  },
+  "hr-employees": {
+   "id": "hr-employees",
+   "title": "Hire to manage: employees",
+   "module": "HR",
+   "summary": "Set up departments, jobs and grades, hire an employee, keep their personal, Iqama, passport and bank details current, and track documents before they expire.",
+   "duration": 214.9,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Hire to manage: employees"
+    },
+    {
+     "t": 20.65,
+     "title": "Departments"
+    },
+    {
+     "t": 35.06,
+     "title": "Jobs"
+    },
+    {
+     "t": 44.26,
+     "title": "Grades"
+    },
+    {
+     "t": 55.44,
+     "title": "Hire a new employee"
+    },
+    {
+     "t": 78.96,
+     "title": "Onboarding checklists"
+    },
+    {
+     "t": 96.14,
+     "title": "The employee list"
+    },
+    {
+     "t": 113.3,
+     "title": "The employee record"
+    },
+    {
+     "t": 135.49,
+     "title": "Iqama and passport"
+    },
+    {
+     "t": 152.54,
+     "title": "Salary bank account"
+    },
+    {
+     "t": 168.12,
+     "title": "Org chart"
+    },
+    {
+     "t": 183.18,
+     "title": "Expiring documents"
+    },
+    {
+     "t": 201.06,
+     "title": "From record to payroll"
+    }
+   ]
+  },
+  "hr-end-of-service": {
+   "id": "hr-end-of-service",
+   "title": "End of service and W P S",
+   "module": "End of service",
+   "summary": "Terminate an employee, calculate the final settlement under Saudi labour law with leave encashment and deductions, track the end of service provision, and produce the W P S salary file.",
+   "duration": 220.2,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "End of service and W P S"
+    },
+    {
+     "t": 23.55,
+     "title": "Record the termination"
+    },
+    {
+     "t": 41.19,
+     "title": "Final settlements"
+    },
+    {
+     "t": 57.72,
+     "title": "Start a settlement"
+    },
+    {
+     "t": 77.03,
+     "title": "The end of service benefit"
+    },
+    {
+     "t": 100.56,
+     "title": "Leave and deductions"
+    },
+    {
+     "t": 119.46,
+     "title": "Settlement totals"
+    },
+    {
+     "t": 133.74,
+     "title": "EOSB calculator"
+    },
+    {
+     "t": 159.03,
+     "title": "EOSB provision"
+    },
+    {
+     "t": 177.77,
+     "title": "W P S salary file"
+    },
+    {
+     "t": 204.82,
+     "title": "A clean exit, every time"
+    }
+   ]
+  },
+  "hr-payroll": {
+   "id": "hr-payroll",
+   "title": "Monthly payroll",
+   "module": "Payroll",
+   "summary": "Set up components, salaries and GOSI, add the month's one-off items and loans, calculate the run, review payslips, get it approved, post it to the general ledger and pay.",
+   "duration": 273.1,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Monthly payroll"
+    },
+    {
+     "t": 23.27,
+     "title": "Salary components"
+    },
+    {
+     "t": 41.78,
+     "title": "Employee salaries"
+    },
+    {
+     "t": 62.15,
+     "title": "Payroll setup"
+    },
+    {
+     "t": 86.37,
+     "title": "Payroll periods"
+    },
+    {
+     "t": 97.34,
+     "title": "One-off entries"
+    },
+    {
+     "t": 113.84,
+     "title": "Employee loans"
+    },
+    {
+     "t": 129.15,
+     "title": "Payroll runs"
+    },
+    {
+     "t": 146.52,
+     "title": "Review the calculation"
+    },
+    {
+     "t": 169.51,
+     "title": "The payslip"
+    },
+    {
+     "t": 194.11,
+     "title": "Finance approval"
+    },
+    {
+     "t": 212.41,
+     "title": "Post and pay"
+    },
+    {
+     "t": 229.15,
+     "title": "The payroll journal"
+    },
+    {
+     "t": 253.5,
+     "title": "Payroll, month after month"
+    }
+   ]
+  },
+  "hr-self-service": {
+   "id": "hr-self-service",
+   "title": "Employee self-service: My Portal",
+   "module": "My Portal",
+   "summary": "Every employee's own portal: dashboard, profile and documents, payslips, leave requests, attendance and clocking in, and onboarding tasks.",
+   "duration": 152.9,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Employee self-service: My Portal"
+    },
+    {
+     "t": 19.38,
+     "title": "Portal dashboard"
+    },
+    {
+     "t": 33.65,
+     "title": "My profile"
+    },
+    {
+     "t": 47.8,
+     "title": "Documents and assets"
+    },
+    {
+     "t": 63.16,
+     "title": "My payslips"
+    },
+    {
+     "t": 81.27,
+     "title": "My leave"
+    },
+    {
+     "t": 91.88,
+     "title": "Request leave"
+    },
+    {
+     "t": 108.11,
+     "title": "My attendance"
+    },
+    {
+     "t": 124.47,
+     "title": "My tasks"
+    },
+    {
+     "t": 138.52,
+     "title": "Your portal, every day"
+    }
+   ]
+  },
+  "hr-time-leave": {
+   "id": "hr-time-leave",
+   "title": "Time and leave",
+   "module": "Time and leave",
+   "summary": "Set shifts and public holidays, collect punches from devices, build attendance, approve overtime, and manage leave types, requests, balances and the leave calendar.",
+   "duration": 212.4,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Time and leave"
+    },
+    {
+     "t": 21.05,
+     "title": "Shifts"
+    },
+    {
+     "t": 42.21,
+     "title": "Public holidays"
+    },
+    {
+     "t": 57.1,
+     "title": "Clock punches"
+    },
+    {
+     "t": 74.52,
+     "title": "Import a device file"
+    },
+    {
+     "t": 95.68,
+     "title": "Attendance"
+    },
+    {
+     "t": 115.09,
+     "title": "Overtime approval"
+    },
+    {
+     "t": 132.31,
+     "title": "Leave types"
+    },
+    {
+     "t": 152.68,
+     "title": "Leave requests"
+    },
+    {
+     "t": 168.9,
+     "title": "Leave balances"
+    },
+    {
+     "t": 184.97,
+     "title": "Leave calendar"
+    },
+    {
+     "t": 200.69,
+     "title": "Ready for payroll"
+    }
+   ]
+  },
+  "scm-counts-minmax": {
+   "id": "scm-counts-minmax",
+   "title": "Physical inventory and replenishment",
+   "module": "Inventory planning",
+   "summary": "Count the warehouse with a physical inventory, approve and post the adjustments, then let min-max planning suggest requisitions and transfers to refill stock.",
+   "duration": 234.8,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Physical inventory and replenishment"
+    },
+    {
+     "t": 19.58,
+     "title": "Physical inventories"
+    },
+    {
+     "t": 38.64,
+     "title": "Setting up a count"
+    },
+    {
+     "t": 64.1,
+     "title": "Tags and counts"
+    },
+    {
+     "t": 85.85,
+     "title": "Approving adjustments"
+    },
+    {
+     "t": 101.79,
+     "title": "Posting adjustments"
+    },
+    {
+     "t": 123.78,
+     "title": "Sourcing rules"
+    },
+    {
+     "t": 145.01,
+     "title": "Run min-max"
+    },
+    {
+     "t": 165.25,
+     "title": "Min-max runs"
+    },
+    {
+     "t": 177.38,
+     "title": "Run suggestions"
+    },
+    {
+     "t": 201.42,
+     "title": "The requisition it created"
+    },
+    {
+     "t": 220.65,
+     "title": "The loop is complete"
+    }
+   ]
+  },
+  "scm-inventory": {
+   "id": "scm-inventory",
+   "title": "Moving stock",
+   "module": "Inventory",
+   "summary": "Receive, issue and transfer stock, check on-hand by location, lots and serials, review the transaction history, reserve stock, use move orders and internal shipments, and see item cost.",
+   "duration": 240.0,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Moving stock"
+    },
+    {
+     "t": 19.71,
+     "title": "Miscellaneous receipt"
+    },
+    {
+     "t": 48.16,
+     "title": "Issues and transfers"
+    },
+    {
+     "t": 71.15,
+     "title": "On-hand by location"
+    },
+    {
+     "t": 92.21,
+     "title": "Lots and serials"
+    },
+    {
+     "t": 115.84,
+     "title": "Material transactions"
+    },
+    {
+     "t": 138.84,
+     "title": "Reservations"
+    },
+    {
+     "t": 157.5,
+     "title": "Move orders"
+    },
+    {
+     "t": 171.09,
+     "title": "Inside a move order"
+    },
+    {
+     "t": 187.73,
+     "title": "Internal shipments"
+    },
+    {
+     "t": 204.68,
+     "title": "Item cost"
+    },
+    {
+     "t": 230.12,
+     "title": "Next: counts and replenishment"
+    }
+   ]
+  },
+  "scm-items": {
+   "id": "scm-items",
+   "title": "Item master and inventory setup",
+   "module": "Inventory setup",
+   "summary": "Set up items, codes, categories and units of measure, assign items to warehouses with lot and serial control, and define organisations, sub-inventories and locators.",
+   "duration": 238.8,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Item master and inventory setup"
+    },
+    {
+     "t": 18.73,
+     "title": "The item master"
+    },
+    {
+     "t": 38.06,
+     "title": "Item attributes"
+    },
+    {
+     "t": 62.74,
+     "title": "Organisations, lots and serials"
+    },
+    {
+     "t": 92.86,
+     "title": "Item code structure"
+    },
+    {
+     "t": 115.27,
+     "title": "Categories"
+    },
+    {
+     "t": 136.43,
+     "title": "Units of measure"
+    },
+    {
+     "t": 157.38,
+     "title": "Inventory organisations"
+    },
+    {
+     "t": 178.69,
+     "title": "Sub-inventories and locators"
+    },
+    {
+     "t": 195.45,
+     "title": "Barcode labels"
+    },
+    {
+     "t": 211.59,
+     "title": "Item import"
+    },
+    {
+     "t": 227.41,
+     "title": "Next: moving stock"
+    }
+   ]
+  },
+  "scm-procurement": {
+   "id": "scm-procurement",
+   "title": "From requisition to purchase order",
+   "module": "Procurement",
+   "summary": "Raise a requisition, get it approved, collect quotes, turn approved lines into a purchase order, and manage suppliers and blanket agreements.",
+   "duration": 231.4,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "From requisition to purchase order"
+    },
+    {
+     "t": 19.26,
+     "title": "Purchase requisitions"
+    },
+    {
+     "t": 37.7,
+     "title": "Raising a requisition"
+    },
+    {
+     "t": 57.64,
+     "title": "Approval history"
+    },
+    {
+     "t": 71.75,
+     "title": "Requests for quotation"
+    },
+    {
+     "t": 85.98,
+     "title": "Quote analysis"
+    },
+    {
+     "t": 106.19,
+     "title": "Autocreate"
+    },
+    {
+     "t": 124.46,
+     "title": "Purchase orders"
+    },
+    {
+     "t": 138.36,
+     "title": "Order lines"
+    },
+    {
+     "t": 161.33,
+     "title": "Approval and print"
+    },
+    {
+     "t": 179.44,
+     "title": "Blanket agreements"
+    },
+    {
+     "t": 204.01,
+     "title": "Suppliers"
+    },
+    {
+     "t": 219.34,
+     "title": "Next: receiving the goods"
+    }
+   ]
+  },
+  "scm-receiving": {
+   "id": "scm-receiving",
+   "title": "Receiving goods",
+   "module": "Receiving",
+   "summary": "Receive deliveries against purchase orders, inspect and put away, review goods received notes, return to the supplier and track supplier performance.",
+   "duration": 167.0,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "Receiving goods"
+    },
+    {
+     "t": 19.64,
+     "title": "Receive against the order"
+    },
+    {
+     "t": 40.04,
+     "title": "Enter what arrived"
+    },
+    {
+     "t": 60.95,
+     "title": "Receiving area"
+    },
+    {
+     "t": 81.16,
+     "title": "Receipts"
+    },
+    {
+     "t": 93.32,
+     "title": "Inside a receipt"
+    },
+    {
+     "t": 113.93,
+     "title": "Return to supplier"
+    },
+    {
+     "t": 134.45,
+     "title": "Supplier performance"
+    },
+    {
+     "t": 156.22,
+     "title": "Next: moving stock"
+    }
+   ]
+  },
+  "scm-sales-orders": {
+   "id": "scm-sales-orders",
+   "title": "Order management: from order to shipment",
+   "module": "Order Management",
+   "summary": "Set prices and discounts, enter and book a sales order, deal with credit holds, pick and ship the goods, and take back returns.",
+   "duration": 190.4,
+   "chapters": [
+    {
+     "t": 0.0,
+     "title": "From order to shipment"
+    },
+    {
+     "t": 14.84,
+     "title": "Price lists"
+    },
+    {
+     "t": 29.76,
+     "title": "Discounts"
+    },
+    {
+     "t": 44.04,
+     "title": "Sales orders"
+    },
+    {
+     "t": 60.87,
+     "title": "The order header"
+    },
+    {
+     "t": 75.81,
+     "title": "Order lines"
+    },
+    {
+     "t": 91.67,
+     "title": "Why it is on hold"
+    },
+    {
+     "t": 108.79,
+     "title": "Order holds"
+    },
+    {
+     "t": 122.62,
+     "title": "Pick release"
+    },
+    {
+     "t": 137.39,
+     "title": "Pick confirm and ship confirm"
+    },
+    {
+     "t": 161.21,
+     "title": "Returns"
+    },
+    {
+     "t": 177.97,
+     "title": "From shipment to cash"
+    }
+   ]
+  }
+ }
+}

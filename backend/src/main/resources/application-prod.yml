@@ -1,0 +1,35 @@
+server:
+  port: ${SERVER_PORT:8080}
+  shutdown: graceful
+
+spring:
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+  jpa:
+    hibernate:
+      ddl-auto: ${HIBERNATE_DDL_AUTO:validate}
+  flyway:
+    enabled: ${FLYWAY_ENABLED:true}
+    baseline-on-migrate: ${FLYWAY_BASELINE_ON_MIGRATE:true}
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+erp:
+  security:
+    require-mfa-for-admins: ${REQUIRE_MFA_FOR_ADMINS:true}
+  demo:
+    seed: false
+    show-logins: false
+  files:
+    root: ${ERP_FILES_ROOT:/var/lib/erp/files}
+
+logging:
+  level:
+    root: WARN
+    com.erp.api: INFO
+    org.flywaydb: INFO
+    org.springframework.boot: INFO

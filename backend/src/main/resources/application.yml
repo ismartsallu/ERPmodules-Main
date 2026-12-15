@@ -1,0 +1,83 @@
+server:
+  port: ${SERVER_PORT:8080}
+  forward-headers-strategy: framework
+
+spring:
+  application:
+    name: erp-backend
+  profiles:
+    default: dev
+  datasource:
+    url: ${DB_URL:jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:erp}?useSSL=${DB_USE_SSL:false}&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=UTF-8&createDatabaseIfNotExist=${DB_AUTO_CREATE:true}}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:0313}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:20}
+      minimum-idle: 5
+      connection-timeout: 30000
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+  flyway:
+    enabled: false
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 26MB
+  mail:
+    host: ${SMTP_HOST:}
+    port: ${SMTP_PORT:587}
+    username: ${SMTP_USER:}
+    password: ${SMTP_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when_authorized
+      probes:
+        enabled: true
+  health:
+    mail:
+      enabled: false
+
+erp:
+  database:
+    auto-migrate: ${SEED_INITIAL_DATA:true}
+  security:
+    require-mfa-for-admins: ${REQUIRE_MFA_FOR_ADMINS:true}
+    field-encryption-key: ${FIELD_ENCRYPTION_KEY:}
+    jwt-secret: ${JWT_SECRET:}
+    access-token-minutes: ${JWT_ACCESS_MINUTES:15}
+    refresh-token-days: ${JWT_REFRESH_DAYS:7}
+  seed:
+    admin-email: ${SEED_ADMIN_EMAIL:admin@erp.local}
+    admin-password: ${SEED_ADMIN_PASSWORD:}
+  gl:
+    require-journal-approval: ${GL_REQUIRE_APPROVAL:false}
+  inv:
+    require-move-order-approval: ${INV_REQUIRE_MO_APPROVAL:true}
+  demo:
+    seed: false
+    show-logins: false
+    user-password: ${DEMO_USER_PASSWORD:}
+  files:
+    root: ${ERP_FILES_ROOT:./data/files}
+    max-bytes: 26214400
+  smtp:
+    from: ${SMTP_FROM:erp@localhost}
+  cors:
+    origins: ${CORS_ALLOWED_ORIGINS:}
+  jobs:
+    enabled: ${JOBS_ENABLED:true}

@@ -1,0 +1,116 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.739
+In this video we follow a purchase from start to finish.
+
+00:00:03.739 --> 00:00:13.621
+Someone asks for goods in a requisition, it is approved, the buyer collects quotes, and the approved lines become a purchase order for the supplier.
+
+00:00:13.621 --> 00:00:18.361
+We are signed in as Khalid, the procurement officer at Al Noor Trading.
+
+00:00:19.261 --> 00:00:22.173
+Every purchase starts with a requisition.
+
+00:00:22.173 --> 00:00:30.837
+The list shows who prepared each one, its total in riyals, and its status: draft, pending approval, approved or cancelled.
+
+00:00:30.837 --> 00:00:36.803
+Some requisitions here were created automatically by a min-max run in the warehouse.
+
+00:00:37.703 --> 00:00:40.852
+To ask for something, click new requisition.
+
+00:00:40.852 --> 00:00:47.650
+Choose the operating unit and the type, such as item, service or repair, and describe the need.
+
+00:00:47.650 --> 00:00:53.805
+Then add lines with the item, quantity, need-by date and where it should be delivered.
+
+00:00:53.805 --> 00:00:56.739
+When you submit it, it goes for approval.
+
+00:00:57.639 --> 00:01:02.215
+Here is an approved requisition for office partition and signage works.
+
+00:01:02.215 --> 00:01:07.242
+The approval history shows each approver, their decision and when it was made.
+
+00:01:07.242 --> 00:01:10.851
+Only approved lines can be turned into a purchase order.
+
+00:01:11.751 --> 00:01:18.716
+When the buyer does not yet know the best price, they send a request for quotation to several suppliers.
+
+00:01:18.716 --> 00:01:25.078
+The list shows each request, its due date, and how many suppliers were invited and have quoted.
+
+00:01:25.978 --> 00:01:30.757
+This request for bearings went to three suppliers, and all three quoted.
+
+00:01:30.757 --> 00:01:35.006
+The quote analysis puts their prices side by side, line by line.
+
+00:01:35.006 --> 00:01:45.294
+The buyer awarded it to Al Noor Safety Equipment, the cheapest at about five thousand eight hundred riyals, and a draft purchase order was created from it.
+
+00:01:46.194 --> 00:01:50.271
+For approved requisitions, autocreate does the typing for you.
+
+00:01:50.271 --> 00:01:55.467
+Pick the operating unit to see every approved line still waiting to be ordered.
+
+00:01:55.467 --> 00:02:03.555
+Tick the lines, choose the supplier and site, and optionally a blanket agreement, and the system builds the purchase order.
+
+00:02:04.455 --> 00:02:10.888
+The purchase orders list shows every order with its supplier, operating unit, type and status.
+
+00:02:10.888 --> 00:02:17.458
+Totals appear in the order currency and in riyals, so an order in US dollars is easy to compare.
+
+00:02:18.358 --> 00:02:25.331
+Opening an order shows the header, with supplier, site, currency and payment terms, and then the lines.
+
+00:02:25.331 --> 00:02:30.815
+This order is for white safety helmets and goggles from Al Noor Safety Equipment.
+
+00:02:30.815 --> 00:02:40.428
+Each line carries its quantity, price, fifteen percent VAT and need-by date, and the order total is about seven thousand eight hundred riyals.
+
+00:02:41.328 --> 00:02:43.947
+Purchase orders go through approval too.
+
+00:02:43.947 --> 00:02:50.297
+This one was submitted by Sanjay and is still pending with Khalid, as the approval history shows.
+
+00:02:50.297 --> 00:02:58.545
+The print P D F button below produces the copy for the supplier, and once an order is approved it can also be emailed to them.
+
+00:02:59.445 --> 00:03:07.787
+For items bought again and again, a blanket agreement fixes the prices with a supplier for a period, up to an amount limit.
+
+00:03:07.787 --> 00:03:14.705
+This one with Saudi Office Pro Trading covers paper, pens and toner up to one hundred thousand riyals.
+
+00:03:14.705 --> 00:03:17.892
+About eleven thousand has been released so far.
+
+00:03:17.892 --> 00:03:23.115
+Each release calls off goods at the agreed prices, without negotiating again.
+
+00:03:24.015 --> 00:03:27.484
+Finally, all of this relies on the supplier master.
+
+00:03:27.484 --> 00:03:38.436
+Each supplier has its name in English and Arabic, its VAT and commercial registration numbers, its currency, and one or more sites with bank and payment details.
+
+00:03:39.336 --> 00:03:42.777
+That is the path from requisition to purchase order.
+
+00:03:42.777 --> 00:03:48.070
+When the supplier delivers, the store team receives the goods against the order.
+
+00:03:48.070 --> 00:03:50.519
+We cover that in the receiving video.
+

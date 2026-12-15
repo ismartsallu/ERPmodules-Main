@@ -1,0 +1,7 @@
+target/
+.git/
+data/
+App_Data/
+*.log
+.idea/
+*.iml

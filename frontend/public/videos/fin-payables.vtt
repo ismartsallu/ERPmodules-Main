@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.794
+This video follows the payables side of procure to pay at Al Noor Trading.
+
+00:00:04.794 --> 00:00:17.686
+A supplier invoice is matched to its purchase order and receipt, holds are reviewed and released, invoices are paid through a payment batch, and aging and supplier statements show what is still owed.
+
+00:00:17.686 --> 00:00:20.796
+We are signed in as Faisal, the finance manager.
+
+00:00:21.696 --> 00:00:25.973
+Supplier invoices lists every invoice the company has received.
+
+00:00:25.973 --> 00:00:34.867
+Each one gets a voucher number, and the list shows the supplier, operating unit, type, due date, amount and the balance still open.
+
+00:00:34.867 --> 00:00:38.737
+Use the filters to find invoices on hold or ready to pay.
+
+00:00:39.637 --> 00:00:43.266
+Let's open an invoice from Al Noor Safety Equipment.
+
+00:00:43.266 --> 00:00:51.990
+The header holds the operating unit, supplier and site, the supplier's own invoice number, dates, currency and payment terms.
+
+00:00:51.990 --> 00:00:58.969
+The invoice has been validated, but the tag at the top says it is on hold, so it cannot be paid yet.
+
+00:00:59.869 --> 00:01:09.277
+On the lines tab, each invoice line was created with Match to PO, so it points to a line on purchase order PO-2026-000001.
+
+00:01:09.277 --> 00:01:11.282
+This is a three way match.
+
+00:01:11.282 --> 00:01:19.534
+When the invoice is validated, the quantity and price are checked against the order and the goods received.
+
+00:01:20.434 --> 00:01:22.152
+The holds tab explains why.
+
+00:01:22.152 --> 00:01:31.819
+Two lines were billed at a higher unit price than the purchase order, and the invoice total is above the order value by more than the allowed tolerance.
+
+00:01:31.819 --> 00:01:38.116
+Someone must check with the supplier, then release each hold with a reason, or correct the invoice.
+
+00:01:39.016 --> 00:01:48.957
+The accounting tab links to the journal created when the invoice was validated, which records the expense or accrual, the input VAT and the amount owed to the supplier.
+
+00:01:48.957 --> 00:01:52.507
+Open journal takes you straight to it in the general ledger.
+
+00:01:53.407 --> 00:01:57.261
+Payables staff do not need to open invoices one by one.
+
+00:01:57.261 --> 00:02:04.757
+The invoice holds page lists every open hold with its reason, invoice, supplier and the date it was placed.
+
+00:02:04.757 --> 00:02:09.030
+When the issue is resolved, click Release and enter a reason.
+
+00:02:09.030 --> 00:02:12.954
+Once all holds are cleared, the invoice becomes payable.
+
+00:02:13.854 --> 00:02:22.824
+Payables to pay shows the validated invoices with no holds, oldest due date first, with any early payment discount and withholding tax.
+
+00:02:22.824 --> 00:02:27.010
+For a single payment, tick the invoices and click Pay selected.
+
+00:02:27.010 --> 00:02:33.190
+Here we tick the Al Noor Safety Equipment invoice for about eight and a half thousand riyals.
+
+00:02:34.090 --> 00:02:37.481
+For the regular payment run, use a payment batch.
+
+00:02:37.481 --> 00:02:44.194
+Choose the operating unit, bank account, payment method and the date to pay invoices due through.
+
+00:02:44.194 --> 00:02:51.806
+The batch selects the invoices, creates one payment per supplier, and produces the file to upload to the bank.
+
+00:02:52.706 --> 00:03:03.699
+Inside a confirmed batch you see each invoice it paid, here the Saudi Electricity Company bill, with the gross amount, withholding tax, discount and the cash paid.
+
+00:03:03.699 --> 00:03:07.813
+The bank file is ready to download and send to Al Rajhi Bank.
+
+00:03:08.713 --> 00:03:10.888
+Every payment has its own record.
+
+00:03:10.888 --> 00:03:16.422
+This one paid Jeddah Industrial Bearings by bank transfer from the Al Rajhi account.
+
+00:03:16.422 --> 00:03:27.359
+It shows the supplier's IBAN, the invoice it settled, the journal in the ledger, and the date the bank cleared it, which is set when the bank statement is reconciled.
+
+00:03:28.259 --> 00:03:36.003
+AP aging shows what the company owes each supplier, split into current, one to thirty days, and older buckets.
+
+00:03:36.003 --> 00:03:41.917
+Al Noor Safety Equipment has an invoice over ninety days old, the one still on hold.
+
+00:03:41.917 --> 00:03:46.071
+Old items like this are worth chasing before the month end.
+
+00:03:46.971 --> 00:03:57.422
+Finally, the supplier statement shows the full story with one supplier for any date range: opening balance, each invoice and payment, and the running balance.
+
+00:03:57.422 --> 00:04:03.243
+Al Noor Safety Equipment is owed about fifteen thousand riyals across two open invoices.
+
+00:04:03.243 --> 00:04:07.807
+Use it to agree balances when the supplier sends their own statement.
+
+00:04:08.707 --> 00:04:19.308
+That is payables in ERP Modules: match every invoice, release holds with a reason, pay through batches, and follow up with aging and supplier statements.
+
+00:04:19.308 --> 00:04:25.128
+Next, see how payments are reconciled against the bank statement in cash management.
+

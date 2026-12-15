@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.150
+This video follows one month of payroll at Al Noor Trading.
+
+00:00:04.150 --> 00:00:12.733
+We start with the setup that payroll relies on, add this month's one-off items, calculate the run and review the payslips.
+
+00:00:12.733 --> 00:00:19.486
+Then the finance manager approves it, it is posted to the general ledger, and salaries are paid.
+
+00:00:19.486 --> 00:00:22.370
+We are signed in as Huda, the HR officer.
+
+00:00:23.270 --> 00:00:26.351
+Everything on a payslip is a salary component.
+
+00:00:26.351 --> 00:00:31.038
+Basic salary, housing and transport allowances are recurring earnings.
+
+00:00:31.038 --> 00:00:40.881
+The flags show which components are prorated for joiners and leavers, which count towards GOSI, and which count towards the end of service benefit.
+
+00:00:41.781 --> 00:00:45.476
+Each employee has a salary made of those components.
+
+00:00:45.476 --> 00:00:55.991
+Here is Mohammed Qureshi, the finance manager, with a basic salary, housing and transport, for a monthly gross of about twenty four thousand riyals.
+
+00:00:55.991 --> 00:01:01.248
+A raise is entered as a dated change, so the history below is always kept.
+
+00:01:02.148 --> 00:01:05.054
+Payroll setup is kept per legal entity.
+
+00:01:05.054 --> 00:01:15.413
+It holds the general ledger accounts that payroll posts to, such as payroll payable, salary expense, GOSI and the end of service provision.
+
+00:01:15.413 --> 00:01:25.473
+Further down are the overtime multipliers, the GOSI rates for Saudi and non Saudi employees, and the details for the W P S salary file.
+
+00:01:26.373 --> 00:01:32.217
+Payroll runs by period, one for each month of the year, each with its own pay date.
+
+00:01:32.217 --> 00:01:36.441
+A period closes automatically once all of its runs are paid.
+
+00:01:37.341 --> 00:01:41.917
+Before the run, HR enters anything that applies to one month only.
+
+00:01:41.917 --> 00:01:48.990
+Here Noura Al-Harbi received a third quarter performance bonus of fifteen hundred riyals in September.
+
+00:01:48.990 --> 00:01:52.942
+Once a run picks it up, the entry is marked as processed.
+
+00:01:53.842 --> 00:01:56.738
+Salary advances and loans are set up once.
+
+00:01:56.738 --> 00:02:01.979
+Reem Al-Shehri borrowed six thousand riyals, repaid at one thousand a month.
+
+00:02:01.979 --> 00:02:08.254
+Each payroll run deducts the installment automatically and reduces the outstanding balance.
+
+00:02:09.154 --> 00:02:10.538
+Now the run itself.
+
+00:02:10.538 --> 00:02:15.345
+The payroll runs list shows each month with its status and totals.
+
+00:02:15.345 --> 00:02:17.239
+September is already paid.
+
+00:02:17.239 --> 00:02:25.615
+October has been calculated for twelve employees, with net pay of about two hundred and twenty one thousand riyals.
+
+00:02:26.515 --> 00:02:36.685
+Opening the October run shows the totals: earnings, deductions, net pay, the employer's GOSI share and this month's end of service accrual.
+
+00:02:36.685 --> 00:02:40.855
+Below is one line per employee with paid and unpaid days.
+
+00:02:40.855 --> 00:02:46.123
+Any errors or warnings must be fixed before the run can go for approval.
+
+00:02:46.123 --> 00:02:48.611
+If something changes, recalculate.
+
+00:02:49.511 --> 00:02:53.328
+Click an employee to see the payslip behind the line.
+
+00:02:53.328 --> 00:03:03.990
+Sanjay Kumar's September payslip lists each component with its Arabic name, including two hours of overtime at one and a half times the hourly rate.
+
+00:03:03.990 --> 00:03:09.537
+As an expat, he pays no employee GOSI, while the employer pays a small share.
+
+00:03:09.537 --> 00:03:13.210
+The Payslip PDF button gives the printable version.
+
+00:03:14.110 --> 00:03:17.333
+Payroll needs the finance manager's approval.
+
+00:03:17.333 --> 00:03:21.558
+Here Faisal, the finance manager, has the October run open.
+
+00:03:21.558 --> 00:03:31.512
+Once it is submitted, the run waits in his My approvals inbox, where he checks the totals and approves it, rejects it, or returns it to HR.
+
+00:03:32.412 --> 00:03:38.943
+After approval, the run is posted to the general ledger, and then marked paid on the pay date.
+
+00:03:38.943 --> 00:03:44.571
+The September run shows both steps: its accrual journal and the date it was paid.
+
+00:03:44.571 --> 00:03:48.253
+From here, payslips can be emailed to every employee.
+
+00:03:49.153 --> 00:03:52.612
+This is the journal payroll created for September.
+
+00:03:52.612 --> 00:04:01.466
+It debits salary expense by cost centre, and credits deductions, payroll payable, GOSI payable and the end of service provision.
+
+00:04:01.466 --> 00:04:07.000
+Debits and credits both total about two hundred and eighty nine thousand riyals.
+
+00:04:07.000 --> 00:04:12.603
+The journal is posted, so the trial balance already includes September's payroll.
+
+00:04:13.503 --> 00:04:20.648
+That is a full payroll month: setup, one-off items, calculation, approval, posting and payment.
+
+00:04:20.648 --> 00:04:32.154
+Next, watch the end of service video for final settlements and the W P S salary file, or the self service video to see payslips from the employee's side.
+

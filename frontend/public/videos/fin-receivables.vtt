@@ -1,0 +1,125 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.303
+In this video we follow money owed to Al Noor Trading, from the invoice to the cash in the bank.
+
+00:00:06.303 --> 00:00:13.787
+We start with the customer, raise and correct invoices, record and apply receipts, and then chase what is overdue.
+
+00:00:14.687 --> 00:00:17.193
+Everything starts with the customer.
+
+00:00:17.193 --> 00:00:22.623
+The customer list shows each customer's VAT number, currency and credit limit.
+
+00:00:22.623 --> 00:00:27.844
+The VAT number matters, because it goes on every tax invoice sent to ZATCA.
+
+00:00:28.744 --> 00:00:33.002
+Open a customer to see the details that drive every document.
+
+00:00:33.002 --> 00:00:41.447
+Riyadh Retail Group pays on net 30 terms, gets standard business e-invoices, and is charged VAT at 15 percent by default.
+
+00:00:41.447 --> 00:00:45.426
+The credit limit is checked when sales orders are booked.
+
+00:00:46.326 --> 00:00:49.855
+Invoices and memos lists every receivable document.
+
+00:00:49.855 --> 00:00:54.007
+Invoices come from shipped sales orders or are entered here.
+
+00:00:54.007 --> 00:00:56.844
+Credit memos reduce what a customer owes.
+
+00:00:56.844 --> 00:01:00.927
+The due amount column shows what is still open on each one.
+
+00:01:01.827 --> 00:01:08.735
+Here is invoice eight for Riyadh Retail Group, about seven thousand six hundred riyals including VAT.
+
+00:01:08.735 --> 00:01:13.318
+A credit memo has already been applied, so the amount due is lower.
+
+00:01:13.318 --> 00:01:15.780
+A completed invoice is never edited.
+
+00:01:15.780 --> 00:01:21.389
+To correct it you create a credit memo, and the journal link shows the accounting.
+
+00:01:22.289 --> 00:01:27.370
+When the customer pays, the cashier records a receipt against a bank account.
+
+00:01:27.370 --> 00:01:31.990
+The unapplied column shows cash that is not yet matched to an invoice.
+
+00:01:31.990 --> 00:01:38.325
+The first receipt here came from an unknown payer, so it waits until the customer is identified.
+
+00:01:39.225 --> 00:01:40.996
+Open a receipt to apply it.
+
+00:01:40.996 --> 00:01:50.114
+This transfer from Eastern Contracting paid invoice four in full, and the remaining five thousand riyals was kept on account as an advance.
+
+00:01:50.114 --> 00:01:55.492
+A wrong application can be undone with unapply, and a bounced payment is reversed.
+
+00:01:56.392 --> 00:02:01.595
+The aging shows each customer's open balance by how many days it is past due.
+
+00:02:01.595 --> 00:02:06.799
+Unapplied receipts are netted off, so you see what each customer really owes.
+
+00:02:06.799 --> 00:02:09.434
+Click a customer to open their account.
+
+00:02:10.334 --> 00:02:18.431
+The customer account brings it all together: the balance, the overdue amount, the credit still available and every open item.
+
+00:02:18.431 --> 00:02:24.131
+From here you can record a new receipt, or download a statement to send to the customer.
+
+00:02:25.031 --> 00:02:28.217
+Collections start from the collector worklist.
+
+00:02:28.217 --> 00:02:36.530
+It lists every customer with an overdue balance, the oldest days overdue, the last activity and the next follow-up date.
+
+00:02:36.530 --> 00:02:40.963
+Log each call or email here, so the whole team sees the history.
+
+00:02:41.863 --> 00:02:45.398
+Sometimes the customer disagrees with an invoice.
+
+00:02:45.398 --> 00:02:49.943
+Here Jeddah Hospitality reports fifteen kits short on delivery.
+
+00:02:49.943 --> 00:02:55.065
+While the dispute is open, the amount is excluded from dunning letters.
+
+00:02:55.065 --> 00:02:58.239
+Resolve it with a credit memo, or reject it.
+
+00:02:59.139 --> 00:03:04.019
+For overdue customers, a dunning run prepares reminder letters by level.
+
+00:03:04.019 --> 00:03:08.288
+It leaves out disputed amounts and customers on a payment plan.
+
+00:03:08.288 --> 00:03:13.846
+This draft run has two letters covering about twenty five thousand riyals overdue.
+
+00:03:14.746 --> 00:03:27.818
+Finally, the receivables dashboard gives management the big picture: open receivables, the share that is overdue, days sales outstanding, unapplied cash and the customers with the largest balances.
+
+00:03:28.718 --> 00:03:31.346
+That is the cycle from invoice to cash.
+
+00:03:31.346 --> 00:03:40.712
+At month end, the AR period close checks and the reconciliation to the general ledger make sure every invoice and receipt is accounted for.
+
+00:03:40.712 --> 00:03:43.745
+The month end close video covers those steps.
+

@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.211
+This video shows how working time and leave are tracked at Al Noor Trading.
+
+00:00:05.211 --> 00:00:14.870
+We set the working calendar, collect clock punches, turn them into daily attendance and overtime, and manage leave from request to balance.
+
+00:00:14.870 --> 00:00:17.302
+Everything here feeds into payroll.
+
+00:00:17.302 --> 00:00:20.151
+We are signed in as Huda, the HR officer.
+
+00:00:21.051 --> 00:00:23.001
+First, the working calendar.
+
+00:00:23.001 --> 00:00:32.887
+A shift sets the working hours, the break, the grace minutes before someone counts as late, and the weekly off days, here Friday and Saturday.
+
+00:00:32.887 --> 00:00:37.761
+The night shift runs overnight and carries a ten percent differential.
+
+00:00:37.761 --> 00:00:41.312
+The assignments tab links each employee to a shift.
+
+00:00:42.212 --> 00:00:49.420
+Public holidays are set for each year: Founding Day, Eid al-Fitr, Eid al-Adha and Saudi National Day.
+
+00:00:49.420 --> 00:00:56.199
+Attendance treats them as days off, and work on a holiday is paid at the holiday overtime rate.
+
+00:00:57.099 --> 00:00:59.756
+Each day, employees clock in and out.
+
+00:00:59.756 --> 00:01:07.943
+Punches arrive from the biometric device at the gate, from the web portal, or as manual corrections with a reason.
+
+00:01:07.943 --> 00:01:13.616
+Here are September's punches, each with its time, direction, source and device.
+
+00:01:14.516 --> 00:01:19.864
+If the device is not connected directly, export its file and import it here.
+
+00:01:19.864 --> 00:01:27.393
+The file needs the employee number or national ID, the time stamp, and optionally the direction and device.
+
+00:01:27.393 --> 00:01:34.782
+Rows already imported are counted as duplicates, not errors, so the same file can safely be loaded twice.
+
+00:01:35.682 --> 00:01:39.304
+Process period turns punches into attendance.
+
+00:01:39.304 --> 00:01:45.340
+Each day gets a status: present, absent, on leave, off, or missing a punch.
+
+00:01:45.340 --> 00:01:48.720
+Late arrivals and overtime are underlined.
+
+00:01:48.720 --> 00:01:54.193
+This is September, with weekends and National Day shown as days off.
+
+00:01:55.093 --> 00:01:57.565
+Overtime is not paid automatically.
+
+00:01:57.565 --> 00:02:02.580
+It waits here for approval, and you can approve all of it or only part.
+
+00:02:02.580 --> 00:02:07.807
+Arun Nair worked nearly five hours of overtime on the second of September.
+
+00:02:07.807 --> 00:02:11.409
+That period is already paid, so the line is locked.
+
+00:02:12.309 --> 00:02:13.058
+Now leave.
+
+00:02:13.058 --> 00:02:15.754
+Leave types follow Saudi labour law.
+
+00:02:15.754 --> 00:02:23.166
+Annual leave accrues monthly, twenty one days a year, rising to thirty after five years of service.
+
+00:02:23.166 --> 00:02:31.776
+Sick, Hajj, marriage, maternity and bereavement leave each have their own entitlement, and some need an attachment.
+
+00:02:32.676 --> 00:02:38.171
+Employees request leave from their own portal, and the request goes through approval.
+
+00:02:38.171 --> 00:02:44.054
+Tariq Mahmood has asked for two days of annual leave next week, and the request is waiting.
+
+00:02:44.054 --> 00:02:47.997
+The approval inbox button opens the requests assigned to you.
+
+00:02:48.897 --> 00:02:54.860
+Leave balances show what each employee has left, after monthly accruals and leave taken.
+
+00:02:54.860 --> 00:03:00.280
+HR can enter opening balances and adjustments here, and run the monthly accrual.
+
+00:03:00.280 --> 00:03:04.074
+Unused annual leave is paid out in the final settlement.
+
+00:03:04.974 --> 00:03:08.858
+The leave calendar shows who is away each day of the month.
+
+00:03:08.858 --> 00:03:13.071
+Approved leave is blue and requests awaiting approval are amber.
+
+00:03:13.071 --> 00:03:19.786
+In November, Noura was on annual leave in the first week, and Tariq's pending request shows next week.
+
+00:03:20.686 --> 00:03:22.392
+That is time and leave.
+
+00:03:22.392 --> 00:03:28.551
+Approved overtime, unpaid leave and absences all flow into the monthly payroll run.
+
+00:03:28.551 --> 00:03:31.518
+Watch the payroll video next to see how.
+

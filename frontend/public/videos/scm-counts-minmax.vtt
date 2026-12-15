@@ -1,0 +1,119 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.350
+In this video we keep the warehouse honest and full.
+
+00:00:03.350 --> 00:00:08.310
+First we count what is really on the shelves and correct the system to match.
+
+00:00:08.310 --> 00:00:14.687
+Then min-max planning finds items running low and raises requisitions and transfers to refill them.
+
+00:00:14.687 --> 00:00:18.681
+We are signed in as Tariq, the storekeeper at Al Noor Trading.
+
+00:00:19.581 --> 00:00:23.655
+Each stock count is a physical inventory for one warehouse.
+
+00:00:23.655 --> 00:00:27.591
+Here is the October cycle count of the Riyadh main store.
+
+00:00:27.591 --> 00:00:37.742
+The list shows its snapshot date, whether transactions were frozen during the count, and how many tags were counted: all fifty, so it is completed.
+
+00:00:38.642 --> 00:00:48.614
+The setup tab defines the count: which sub-inventories are included, whether to freeze stock movements while counting, and the approval tolerances.
+
+00:00:48.614 --> 00:00:58.653
+Differences within the tolerance post straight away, while larger ones, here above sixty percent or five thousand riyals, need a manager's approval.
+
+00:00:58.653 --> 00:01:03.198
+Taking the snapshot then creates one tag per item, locator and lot.
+
+00:01:04.098 --> 00:01:08.572
+Counters walk the shelves with the tags and enter what they find.
+
+00:01:08.572 --> 00:01:12.220
+Each tag compares the system quantity with the count.
+
+00:01:12.220 --> 00:01:20.479
+For blue pens the system expected six hundred and ninety, but six hundred and eighty nine were found, a shortage of one.
+
+00:01:20.479 --> 00:01:24.954
+Each difference gets a type, such as shortage, excess or damaged.
+
+00:01:25.854 --> 00:01:29.733
+Variances beyond the tolerance come to the approvals tab.
+
+00:01:29.733 --> 00:01:34.701
+A manager reviews each one, and approves it or rejects it with a comment.
+
+00:01:34.701 --> 00:01:37.968
+You cannot approve a count you entered yourself.
+
+00:01:37.968 --> 00:01:40.895
+For this count nothing is waiting any more.
+
+00:01:41.795 --> 00:01:43.631
+The summary totals the count.
+
+00:01:43.631 --> 00:01:45.404
+All fifty tags were counted.
+
+00:01:45.404 --> 00:01:54.839
+Shortages came to about six thousand one hundred riyals and excess to about four hundred and thirty, a net loss of about five thousand seven hundred.
+
+00:01:54.839 --> 00:02:02.880
+Posting the adjustments corrects the on-hand quantities and sends this value to the inventory adjustment account in the ledger.
+
+00:02:03.780 --> 00:02:04.972
+Now replenishment.
+
+00:02:04.972 --> 00:02:08.415
+Sourcing rules say where new stock should come from.
+
+00:02:08.415 --> 00:02:19.803
+In Riyadh, most items are bought from Al Noor Safety Equipment, copy paper is transferred from the Jeddah warehouse, and the receiving dock is refilled from the main store.
+
+00:02:19.803 --> 00:02:24.106
+The minimum and maximum for each item are set on the item itself.
+
+00:02:25.006 --> 00:02:30.631
+To run planning, pick the level: the whole organisation or a single sub-inventory.
+
+00:02:30.631 --> 00:02:40.442
+Tick net open demand to subtract stock already promised to orders, and create supply to raise draft requisitions and move orders automatically.
+
+00:02:40.442 --> 00:02:44.352
+Or run it as a report only, to see the suggestions first.
+
+00:02:45.252 --> 00:02:46.441
+Every run is kept.
+
+00:02:46.441 --> 00:02:56.484
+Here there are two from the end of October: one for the whole Riyadh warehouse that found four items, and one for a single sub-inventory that found two.
+
+00:02:57.384 --> 00:03:07.550
+Opening a run shows the working for each item: on hand, on order, open demand and available, against its minimum and maximum, and the quantity to order.
+
+00:03:07.550 --> 00:03:15.175
+Goggles, helmets and bearings fell below their minimums, so the run raised a purchase requisition to the supplier.
+
+00:03:15.175 --> 00:03:20.525
+Copy paper is sourced from Jeddah, so it became an internal requisition instead.
+
+00:03:21.425 --> 00:03:29.429
+Here is the draft requisition the run created, for helmets, goggles and bearings, worth about five thousand four hundred riyals.
+
+00:03:29.429 --> 00:03:39.746
+The buyer reviews it and submits it for approval, and from there it follows the normal path to a purchase order and a receipt, bringing stock back above the minimum.
+
+00:03:40.646 --> 00:03:42.077
+That closes the loop.
+
+00:03:42.077 --> 00:03:49.298
+Counts keep the stock accurate, min-max keeps it topped up, and purchasing and receiving bring it back in.
+
+00:03:49.298 --> 00:03:53.863
+See the procurement and receiving videos for the rest of the cycle.
+

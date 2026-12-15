@@ -1,0 +1,131 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.349
+In this video the system administrator sets up ERP Modules for Al Noor Trading.
+
+00:00:05.349 --> 00:00:15.437
+We build the company structure first, then give people access, define who approves what, and finish with the setup lists that every module relies on.
+
+00:00:16.337 --> 00:00:23.119
+Everything starts with the legal entity, the company registered with the Ministry of Commerce and ZATCA.
+
+00:00:23.119 --> 00:00:30.619
+Al Noor Trading has its commercial registration number, its VAT number and Saudi riyals as its functional currency.
+
+00:00:30.619 --> 00:00:33.358
+These details appear on every tax invoice.
+
+00:00:34.258 --> 00:00:39.563
+Next comes the fiscal calendar, which says when the financial year starts.
+
+00:00:39.563 --> 00:00:42.431
+Al Noor uses a January to December year.
+
+00:00:42.431 --> 00:00:48.095
+Monthly accounting periods are generated from the calendar, one year at a time.
+
+00:00:48.995 --> 00:00:56.684
+The ledger brings the pieces together: the legal entity, its currency, its calendar and its chart of accounts.
+
+00:00:56.684 --> 00:01:01.577
+Every journal from every module posts into this ledger, A N T Primary.
+
+00:01:02.477 --> 00:01:07.651
+Operating units are the branches that do business, here Riyadh and Jeddah.
+
+00:01:07.651 --> 00:01:14.712
+Invoices, orders and receipts belong to an operating unit, and each unit posts to the primary ledger.
+
+00:01:14.712 --> 00:01:17.439
+Users can later be limited to one unit.
+
+00:01:18.339 --> 00:01:20.243
+Now we give people access.
+
+00:01:20.243 --> 00:01:27.275
+Every person has their own user, created by the administrator, because there is no self sign up.
+
+00:01:27.275 --> 00:01:31.596
+The roles button on each row shows what that person can do.
+
+00:01:32.496 --> 00:01:34.221
+Here are Faisal's roles.
+
+00:01:34.221 --> 00:01:39.109
+He is a finance manager, scoped to the legal entity Al Noor Trading.
+
+00:01:39.109 --> 00:01:49.028
+A role can be global, or limited to one legal entity or one operating unit, so a branch accountant only sees their own branch's documents.
+
+00:01:49.928 --> 00:01:57.830
+A role is a named set of permissions, such as entering AP invoices, paying them, or closing the payables period.
+
+00:01:57.830 --> 00:02:00.794
+The super admin role has every permission.
+
+00:02:00.794 --> 00:02:08.909
+A role can also require multi factor authentication, so everyone holding it must sign in with an authenticator app.
+
+00:02:09.809 --> 00:02:13.003
+Approval limits decide who signs off on what.
+
+00:02:13.003 --> 00:02:17.263
+For each document type, each job title has a maximum amount.
+
+00:02:17.263 --> 00:02:28.977
+For journals, a finance manager can approve up to half a million riyals, the chief financial officer up to five million, and the chief executive up to fifty million.
+
+00:02:28.977 --> 00:02:31.959
+Larger amounts go up the management chain.
+
+00:02:32.859 --> 00:02:37.311
+Approval rules add an extra approver on top of the normal chain.
+
+00:02:37.311 --> 00:02:45.867
+Choose the document type, an operating unit if the rule is local, the amount from which it applies, and the extra approver.
+
+00:02:45.867 --> 00:02:48.371
+No rules are set up in the demo yet.
+
+00:02:49.271 --> 00:02:51.902
+Document sequences control numbering.
+
+00:02:51.902 --> 00:02:58.871
+Each document type, from journals and purchase orders to AP and AR invoices, has its own sequence.
+
+00:02:58.871 --> 00:03:05.128
+A sequence can cover all operating units or just one, and can restart every fiscal year.
+
+00:03:05.128 --> 00:03:14.941
+Further along each row are the prefix, the next number, and whether numbering is gapless, which auditors expect for journals and invoices.
+
+00:03:15.841 --> 00:03:23.971
+Lookups are the short lists behind many dropdowns, such as customer classes, payment methods and Incoterms.
+
+00:03:23.971 --> 00:03:26.403
+Select a type to see its values.
+
+00:03:26.403 --> 00:03:32.329
+Customer class has retail, wholesale, hospitality, contracting and government.
+
+00:03:32.329 --> 00:03:36.812
+Add a value here and it appears in the forms straight away.
+
+00:03:37.712 --> 00:03:43.637
+Finally, custom fields let you capture information the standard screens do not have.
+
+00:03:43.637 --> 00:03:50.690
+Pick the screen, give the field a code and a label, choose its type, and say whether it is required.
+
+00:03:50.690 --> 00:03:53.794
+A list field takes its values from a lookup.
+
+00:03:54.694 --> 00:04:02.020
+With the company structure, user access and setup in place, Al Noor Trading is ready for business.
+
+00:04:02.020 --> 00:04:05.160
+Each team can now start in its own module.
+
+00:04:05.160 --> 00:04:09.346
+Watch the other videos for finance, supply chain and HR.
+

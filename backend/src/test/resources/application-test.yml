@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:erptest;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+
+erp:
+  security:
+    require-mfa-for-admins: false
+    field-encryption-key: wNn/pZmZv8/2OOZjuhGkjvbvFK1LkdSJMVWBN4t09lI=
+    jwt-secret: test-only-jwt-secret-key-at-least-64-bytes-long-for-hs256-signing-0123456789
+  seed:
+    admin-password: Admin@12345
+  demo:
+    seed: false
+    show-logins: false
+    user-password: Demo@12345
+  cors:
+    origins:
+      - http://localhost:5173
+      - http://127.0.0.1:5173
+      - http://localhost:4200

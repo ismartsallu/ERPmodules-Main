@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.179
+In this video the supplier's truck has arrived.
+
+00:00:03.179 --> 00:00:14.543
+We receive the goods against the purchase order, inspect and put them away, look at the goods received note, return anything faulty, and see how each supplier performs.
+
+00:00:14.543 --> 00:00:18.736
+We are signed in as Tariq, the storekeeper at Al Noor Trading.
+
+00:00:19.636 --> 00:00:21.373
+Start on the receive page.
+
+00:00:21.373 --> 00:00:26.250
+Pick the warehouse, here Riyadh, and the supplier from the delivery note.
+
+00:00:26.250 --> 00:00:30.926
+Every approved purchase order line still waiting for delivery appears.
+
+00:00:30.926 --> 00:00:39.142
+This order for blue pens was for three hundred boxes, one hundred and fifty have arrived, and one hundred and fifty remain.
+
+00:00:40.042 --> 00:00:46.148
+Type the supplier's packing slip number, then the quantity that actually arrived on each line.
+
+00:00:46.148 --> 00:00:51.474
+Items under lot or serial control ask for their lot numbers and expiry dates here.
+
+00:00:51.474 --> 00:00:54.722
+Create G R N then records the goods received note.
+
+00:00:54.722 --> 00:01:00.048
+The receipt tolerance on the order warns you if you receive more than was ordered.
+
+00:01:00.948 --> 00:01:04.772
+Some order lines need inspection before they go into stock.
+
+00:01:04.772 --> 00:01:14.365
+Those receipts wait in the receiving area, where quality checks accept or reject each quantity, and accepted goods are delivered to a sub-inventory.
+
+00:01:14.365 --> 00:01:20.264
+Today the Riyadh receiving area is empty, so everything received has already been put away.
+
+00:01:21.164 --> 00:01:28.688
+The receipts list keeps every goods received note, with its date, supplier, packing slip and number of lines.
+
+00:01:28.688 --> 00:01:32.416
+Filter by supplier or date to find a delivery quickly.
+
+00:01:33.316 --> 00:01:36.657
+Opening a receipt shows each step it went through.
+
+00:01:36.657 --> 00:01:40.332
+Here Saudi Office Pro Trading delivered pens and toner.
+
+00:01:40.332 --> 00:01:50.020
+Each line was first received, then delivered into stock, and the deliver step links to the material transaction that raised the on-hand quantity.
+
+00:01:50.020 --> 00:01:53.027
+Print G R N gives a signed copy for the file.
+
+00:01:53.927 --> 00:01:58.746
+If goods turn out faulty, or too many came, click return on the line.
+
+00:01:58.746 --> 00:02:03.845
+Enter the quantity going back, a reason code and a comment, then confirm.
+
+00:02:03.845 --> 00:02:09.153
+The return takes the goods back out of stock and is recorded on the receipt.
+
+00:02:09.153 --> 00:02:13.553
+Correct is used instead when a quantity was simply typed wrong.
+
+00:02:14.453 --> 00:02:19.002
+Finally, supplier performance turns all these receipts into a score.
+
+00:02:19.002 --> 00:02:20.942
+Pick a supplier and a period.
+
+00:02:20.942 --> 00:02:30.106
+Saudi Office Pro Trading delivered on time every time this year, with nothing rejected, and about one and a half thousand units received.
+
+00:02:30.106 --> 00:02:35.324
+Buyers use this when choosing who to invite to the next request for quotation.
+
+00:02:36.224 --> 00:02:41.096
+That is receiving, from the truck at the door to stock on the shelf.
+
+00:02:41.096 --> 00:02:46.112
+Next, we look at how the store moves, issues and transfers that stock.
+

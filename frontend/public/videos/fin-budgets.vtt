@@ -1,0 +1,104 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.464
+This video shows how Al Noor Trading plans its spending and keeps it under control.
+
+00:00:05.464 --> 00:00:16.062
+We create the year's budget, decide which accounts are controlled, check the funds available before spending, and move budget between accounts when plans change.
+
+00:00:16.062 --> 00:00:19.221
+We are signed in as Faisal, the finance manager.
+
+00:00:20.121 --> 00:00:22.554
+Every budget lives in a version.
+
+00:00:22.554 --> 00:00:26.660
+For 2026 the company has one version, FY2026 Original.
+
+00:00:26.660 --> 00:00:32.286
+It is open and marked as current, so it is the one used for funds control.
+
+00:00:32.286 --> 00:00:41.182
+When the budget is final, freeze it so nobody can change the figures, or create a new version for a revised forecast.
+
+00:00:42.082 --> 00:00:48.823
+Budget entry shows the chosen version as a grid, with one row per account and one column per month.
+
+00:00:48.823 --> 00:00:54.815
+The head office rent account, for example, is budgeted at sixty thousand riyals a month.
+
+00:00:54.815 --> 00:01:00.399
+Type the amounts and save, or use budget upload to load the whole year from Excel.
+
+00:01:01.299 --> 00:01:06.181
+Budget controls decide which accounts are checked before money is committed.
+
+00:01:06.181 --> 00:01:12.926
+Rent and office supplies at head office are absolute, so a document that would go over budget is stopped.
+
+00:01:12.926 --> 00:01:16.909
+Marketing is advisory, so the user is warned but can continue.
+
+00:01:16.909 --> 00:01:21.919
+The time basis says whether the check uses the year to date or the whole year.
+
+00:01:22.819 --> 00:01:27.668
+Before raising a requisition or a purchase order, check the funds available.
+
+00:01:27.668 --> 00:01:33.792
+For office supplies at head office, the annual budget is one hundred and twenty thousand riyals.
+
+00:01:33.792 --> 00:01:43.043
+Open purchase orders have already reserved about twelve thousand seven hundred as encumbrance, and seventeen thousand six hundred has been spent.
+
+00:01:43.043 --> 00:01:46.680
+That leaves eighty nine thousand seven hundred available.
+
+00:01:47.580 --> 00:01:52.086
+The marketing account works the same way, but its control is advisory.
+
+00:01:52.086 --> 00:02:04.253
+Of its three hundred and ninety thousand riyal budget, one hundred and thirty five thousand is committed on orders and one hundred and sixty five thousand is spent, leaving ninety thousand.
+
+00:02:04.253 --> 00:02:07.536
+Going past that would raise a warning, not a block.
+
+00:02:08.436 --> 00:02:12.426
+When priorities change, move budget instead of overspending.
+
+00:02:12.426 --> 00:02:22.002
+This transfer moves twelve thousand riyals from professional fees to travel in November, to cover extra sales team travel for the Q4 exhibition.
+
+00:02:22.002 --> 00:02:26.657
+It is pending approval, and the budget only moves once it is approved.
+
+00:02:27.557 --> 00:02:29.776
+To request a transfer, click New.
+
+00:02:29.776 --> 00:02:38.855
+Choose the budget version and the period, enter the account to take budget from and the account to give it to, the amount and a reason.
+
+00:02:38.855 --> 00:02:41.949
+Create the draft, then submit it for approval.
+
+00:02:42.849 --> 00:02:48.470
+To compare budget with actual month by month, use account inquiry in the general ledger.
+
+00:02:48.470 --> 00:02:58.498
+For marketing, each month shows what was actually booked next to its budget of thirty thousand riyals, with a column for any amount committed on open orders.
+
+00:02:58.498 --> 00:03:01.565
+Months with no spending stand out straight away.
+
+00:03:02.465 --> 00:03:09.827
+For a view across all accounts, open the report catalog and choose budget versus actual under general ledger.
+
+00:03:09.827 --> 00:03:16.851
+Set the ledger, version and periods, then view it on screen or export it to Excel or PDF for management.
+
+00:03:17.751 --> 00:03:28.900
+That is budgeting in ERP Modules: plan by version, control the accounts that matter, check funds before committing, and move budget through approved transfers.
+
+00:03:28.900 --> 00:03:33.528
+Next, follow a supplier invoice from entry to payment in payables.
+

@@ -1,0 +1,110 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.463
+In this video we follow a customer order at Al Noor Trading from the price list to the shipment.
+
+00:00:06.463 --> 00:00:13.937
+We set prices, book an order, deal with a credit hold, pick and ship the goods, and finally take back a return.
+
+00:00:14.837 --> 00:00:16.861
+Prices come from price lists.
+
+00:00:16.861 --> 00:00:20.978
+The standard list applies to all customers in Saudi riyals.
+
+00:00:20.978 --> 00:00:28.864
+Riyadh Retail Group also has its own list with agreed prices, which wins over the standard one for that customer.
+
+00:00:29.764 --> 00:00:32.554
+Discounts sit on top of the price list.
+
+00:00:32.554 --> 00:00:38.920
+They can apply to a customer, an item or a whole item category, with start and end dates.
+
+00:00:38.920 --> 00:00:43.141
+Here Eastern Contracting gets five percent off one bearing.
+
+00:00:44.041 --> 00:00:48.024
+The sales orders list holds quotes and orders together.
+
+00:00:48.024 --> 00:00:52.803
+Each order moves from draft to booked, then to shipped and closed.
+
+00:00:52.803 --> 00:00:56.714
+You can filter by status, or show only orders on hold.
+
+00:00:56.714 --> 00:00:59.973
+Let's open order two for Eastern Contracting.
+
+00:01:00.873 --> 00:01:10.208
+The order header holds the customer, the bill to and ship to sites, the warehouse that will ship, the price list and the payment terms.
+
+00:01:10.208 --> 00:01:14.910
+This order is booked, but it is also on hold, so it cannot ship yet.
+
+00:01:15.810 --> 00:01:17.882
+The lines show what was ordered.
+
+00:01:17.882 --> 00:01:25.460
+The bearing line picked up the five percent discount automatically, and VAT at fifteen percent is added to each line.
+
+00:01:25.460 --> 00:01:30.772
+Booking also reserves the stock in the warehouse, so it is kept for this customer.
+
+00:01:31.672 --> 00:01:33.535
+The holds tab explains why.
+
+00:01:33.535 --> 00:01:43.403
+When the order was booked, the system checked the customer's credit exposure, meaning open invoices plus open orders, against the credit limit.
+
+00:01:43.403 --> 00:01:47.888
+It was over the limit, so a credit hold was placed automatically.
+
+00:01:48.788 --> 00:01:54.678
+Credit control works from the order holds page, which lists every open hold with its reason.
+
+00:01:54.678 --> 00:02:01.720
+Once the customer pays or the limit is raised, they release the hold with a note, and the order can be picked.
+
+00:02:02.620 --> 00:02:05.433
+Shipping is where the warehouse takes over.
+
+00:02:05.433 --> 00:02:09.488
+Ready to release lists booked lines with their reserved stock.
+
+00:02:09.488 --> 00:02:13.086
+Lines on hold are flagged and stay here until released.
+
+00:02:13.086 --> 00:02:16.487
+Release all shown sends everything else for picking.
+
+00:02:17.387 --> 00:02:19.672
+Released lines become deliveries.
+
+00:02:19.672 --> 00:02:27.428
+The storekeeper confirms the pick, with the sub-inventory, locator and lot, and then ship confirms the delivery.
+
+00:02:27.428 --> 00:02:32.829
+Delivery one, for order one, has already shipped with its carrier and waybill.
+
+00:02:32.829 --> 00:02:40.307
+Ship confirm takes the stock out of inventory, and the shipment is then ready to be invoiced in receivables.
+
+00:02:41.207 --> 00:02:47.341
+If a customer sends goods back, you raise a return authorisation against the original order.
+
+00:02:47.341 --> 00:02:50.807
+Here Riyadh Retail Group returned part of order one.
+
+00:02:50.807 --> 00:02:57.074
+Once the goods are received back into stock, a credit memo is issued and the return is closed.
+
+00:02:57.974 --> 00:03:00.795
+That is the journey from order to shipment.
+
+00:03:00.795 --> 00:03:06.372
+Shipped orders are invoiced in receivables, where receipts and collections take over.
+
+00:03:06.372 --> 00:03:09.521
+Watch the receivables video to follow the money.
+

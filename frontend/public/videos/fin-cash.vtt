@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.151
+This video shows how Al Noor Trading keeps its books in step with the bank.
+
+00:00:05.151 --> 00:00:16.690
+We set up banks and bank accounts, load the bank statement, reconcile each line against payments and journals, move money between accounts, and check the cash position.
+
+00:00:16.690 --> 00:00:19.986
+We are signed in as Faisal, the finance manager.
+
+00:00:20.886 --> 00:00:24.936
+Cash management starts with the banks the company works with.
+
+00:00:24.936 --> 00:00:29.518
+Al Noor Trading banks with Al Rajhi Bank and the Saudi National Bank.
+
+00:00:29.518 --> 00:00:33.568
+Each bank has its English and Arabic name and its SWIFT code.
+
+00:00:34.468 --> 00:00:40.087
+Each bank account belongs to a legal entity and has its account number, IBAN and currency.
+
+00:00:40.087 --> 00:00:47.330
+It is linked to a cash account in the general ledger, so every payment and receipt through this account posts there.
+
+00:00:47.330 --> 00:00:53.324
+Further along the row are the bank charges account and the payment file format the bank expects.
+
+00:00:54.224 --> 00:01:00.850
+Every month the bank statement is loaded, either by uploading the bank's file or by entering it by hand.
+
+00:01:00.850 --> 00:01:12.765
+Here is the September statement for the Al Rajhi account, with ten lines, an opening balance of about seven point six million riyals and a closing balance of about ten point four million.
+
+00:01:12.765 --> 00:01:14.804
+All of its lines are reconciled.
+
+00:01:15.704 --> 00:01:19.273
+Open the statement to reach the reconciliation workbench.
+
+00:01:19.273 --> 00:01:24.343
+The summary checks that the lines add up from the opening to the closing balance.
+
+00:01:24.343 --> 00:01:32.231
+Click auto-reconcile statement, and the system matches each line to a payment, a receipt or a journal by reference and amount.
+
+00:01:33.131 --> 00:01:36.619
+Each statement line shows what it was matched to.
+
+00:01:36.619 --> 00:01:47.797
+This line is the bank transfer for supplier payment PAY-000005, and other lines match the payroll, the monthly rent journal and a batch of customer receipts.
+
+00:01:47.797 --> 00:01:51.997
+Reconciling a payment also marks it as cleared in payables.
+
+00:01:52.897 --> 00:01:59.428
+Some lines have nothing to match, like the monthly account fee of one hundred and eighty five riyals.
+
+00:01:59.428 --> 00:02:06.087
+These are posted as external items: pick the offset account and the system creates the journal for you.
+
+00:02:06.087 --> 00:02:10.678
+If a line was matched by mistake, click Unreconcile and match it again.
+
+00:02:11.578 --> 00:02:16.067
+To move money between the company's own accounts, use bank transfers.
+
+00:02:16.067 --> 00:02:21.142
+Choose the from and to accounts, the date and the amount, and add a reference.
+
+00:02:21.142 --> 00:02:29.534
+Posting the transfer creates the journal between the two cash accounts, and asks for an exchange rate when the currencies differ.
+
+00:02:30.434 --> 00:02:32.736
+Cash position gives the daily view.
+
+00:02:32.736 --> 00:02:37.997
+For the Al Rajhi account, the ledger shows about eight point six million riyals.
+
+00:02:37.997 --> 00:02:46.809
+Two payments worth about twenty four thousand have not yet appeared on a bank statement, and the last statement loaded is September's.
+
+00:02:46.809 --> 00:02:52.465
+The Saudi National Bank account has no statement yet, which is a reminder to load one.
+
+00:02:53.365 --> 00:02:56.483
+Those two payments are easy to find in payables.
+
+00:02:56.483 --> 00:03:02.525
+Payments to Hijaz Fasteners and to the Saudi Electricity Company are still in created status.
+
+00:03:02.525 --> 00:03:08.761
+When the October statement is loaded and reconciled, they will be matched and marked as cleared.
+
+00:03:09.661 --> 00:03:23.218
+That is cash management in ERP Modules: banks and accounts set up once, statements loaded and reconciled every month, transfers posted with their journals, and the cash position checked before each payment run.
+

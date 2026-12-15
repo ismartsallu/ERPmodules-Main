@@ -1,0 +1,110 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.702
+In this video we close October for Al Noor Trading.
+
+00:00:03.702 --> 00:00:05.009
+The order matters.
+
+00:00:05.009 --> 00:00:11.034
+First the sub-ledgers, payables, receivables and inventory, are checked and closed.
+
+00:00:11.034 --> 00:00:18.656
+Then the general ledger is reconciled, reviewed in the trial balance and closed, and the reports are run.
+
+00:00:19.556 --> 00:00:23.441
+Accounting periods control when journals can be posted.
+
+00:00:23.441 --> 00:00:28.809
+Each ledger has one period per month, plus an adjustment period at year end.
+
+00:00:28.809 --> 00:00:35.377
+January to October are open here, and November and December are open for future entries only.
+
+00:00:35.377 --> 00:00:38.697
+Closing a period stops any more postings to it.
+
+00:00:39.597 --> 00:00:43.583
+Payables has its own period status beside the ledger status.
+
+00:00:43.583 --> 00:00:48.765
+Before closing, every invoice must be accounted for and nothing left unposted.
+
+00:00:48.765 --> 00:00:54.744
+If anything stands in the way, the close is refused and the blocking documents are listed.
+
+00:00:55.644 --> 00:01:00.540
+For receivables, the period close checks list what stands in the way.
+
+00:01:00.540 --> 00:01:05.294
+Draft transactions are blockers and must be completed or cancelled.
+
+00:01:05.294 --> 00:01:12.178
+Unapplied cash, unrevalued foreign currency invoices and shipments not yet invoiced are warnings.
+
+00:01:12.178 --> 00:01:16.009
+October has no blockers, but a few warnings to review.
+
+00:01:16.909 --> 00:01:19.530
+One warning was about foreign currency.
+
+00:01:19.530 --> 00:01:27.594
+Jeddah Hospitality has an invoice in US dollars, so before closing, open receivables are revalued at the month end rate.
+
+00:01:27.594 --> 00:01:34.919
+The gain or loss is posted on the last day of the period and reverses automatically at the start of the next.
+
+00:01:34.919 --> 00:01:37.405
+No run has been made for October yet.
+
+00:01:38.305 --> 00:01:45.424
+The reconciliation compares the open items in receivables with the receivable control account in the general ledger.
+
+00:01:45.424 --> 00:01:51.194
+Here the ledger holds far more than the sub-ledger, a difference of about four million riyals.
+
+00:01:51.194 --> 00:01:59.295
+A gap like this must be explained, for example by journals entered directly to the control account, before the books are signed off.
+
+00:02:00.195 --> 00:02:04.306
+Inventory has its own periods for each inventory organisation.
+
+00:02:04.306 --> 00:02:10.738
+They are opened and closed in date order, and closing one freezes the stock value for that month.
+
+00:02:10.738 --> 00:02:16.242
+In the demo they are not opened yet, so the next action offered is to open January.
+
+00:02:17.142 --> 00:02:27.204
+Every sub-ledger sends its accounting to the general ledger as journals, and the source column shows where each one came from, such as payroll or receivables.
+
+00:02:27.204 --> 00:02:30.770
+Manual journals from the accountants sit alongside them.
+
+00:02:30.770 --> 00:02:38.922
+Before the close, check that nothing is left in draft or waiting for approval, since only posted journals count in the balances.
+
+00:02:39.822 --> 00:02:44.887
+With the sub-ledgers in order, run the trial balance for the ledger and period.
+
+00:02:44.887 --> 00:02:51.233
+Every account shows its opening balance, the debits and credits for October and the ending balance.
+
+00:02:51.233 --> 00:02:56.298
+Click an account to drill into its journals, or export the whole list to Excel.
+
+00:02:57.198 --> 00:03:02.788
+Finally, the finance manager runs the month end reports from the report catalog.
+
+00:03:02.788 --> 00:03:04.884
+Reports are grouped by module.
+
+00:03:04.884 --> 00:03:12.500
+Choose one, set the period and other parameters, then view it on screen or export it for the management pack.
+
+00:03:13.400 --> 00:03:19.864
+When every sub-ledger is closed and the reconciliations are clear, close the general ledger period.
+
+00:03:19.864 --> 00:03:25.087
+Nothing more can be posted to October, and the numbers in the reports are final.
+

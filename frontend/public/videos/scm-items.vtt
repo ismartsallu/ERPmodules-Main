@@ -1,0 +1,104 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.894
+Before anything can be bought, stored or sold, it has to exist in the item master, and the warehouses have to be set up.
+
+00:00:07.894 --> 00:00:13.156
+In this video we walk through the items and the inventory structure behind them.
+
+00:00:13.156 --> 00:00:17.826
+We are signed in as Khalid, the procurement officer at Al Noor Trading.
+
+00:00:18.726 --> 00:00:23.808
+The item master lists every item the company buys, stocks or sells.
+
+00:00:23.808 --> 00:00:32.758
+Each has a code, a type such as inventory or fixed asset, a primary unit of measure, an optional barcode and a status.
+
+00:00:32.758 --> 00:00:37.157
+Filter by type, status or organisation to narrow the list.
+
+00:00:38.057 --> 00:00:44.727
+Opening an item, here hand sanitiser in five hundred millilitre bottles, shows its main attributes.
+
+00:00:44.727 --> 00:00:57.930
+Below the description and type are the units and control flags: the primary and purchasing unit of measure, and whether the item is stockable, purchasable, transactable and orderable by customers.
+
+00:00:57.930 --> 00:01:01.837
+Further down are weight, dimensions, barcode and tax code.
+
+00:01:02.737 --> 00:01:09.926
+An item is defined once, in the item master organisation, and then assigned to each warehouse that holds it.
+
+00:01:09.926 --> 00:01:20.176
+The organisations tab sets, per warehouse, whether the item is lot or serial controlled, its shelf life, and its min and max quantities for replenishment.
+
+00:01:20.176 --> 00:01:31.957
+Hand sanitiser expires, so in Riyadh and Jeddah it is lot controlled, with a shelf life of five hundred and forty days and a min of twenty four and max of two hundred and forty.
+
+00:01:32.857 --> 00:01:36.561
+The item code structure decides how codes are built.
+
+00:01:36.561 --> 00:01:46.963
+Al Noor Trading uses a single segment of up to forty characters, with letters, digits and dashes, which gives codes like O F C dash P P R dash A4.
+
+00:01:46.963 --> 00:01:54.372
+A company can split codes into several segments, such as family and size, with a delimiter between them.
+
+00:01:55.272 --> 00:02:01.759
+Categories group similar items, such as office supplies, safety equipment or spare parts.
+
+00:02:01.759 --> 00:02:11.744
+They belong to category sets: the inventory set is mandatory, so every item needs a category there, while the purchasing set is optional.
+
+00:02:11.744 --> 00:02:15.533
+Categories can also carry accounts per organisation.
+
+00:02:16.433 --> 00:02:22.208
+Units of measure are grouped into classes, such as quantity, weight, volume and length.
+
+00:02:22.208 --> 00:02:30.771
+Each unit has a rate to the base unit of its class, so a dozen converts to twelve each, and a gram to a thousandth of a kilogram.
+
+00:02:30.771 --> 00:02:36.479
+Conversions for a single item packed differently can be added on the conversions page.
+
+00:02:37.379 --> 00:02:44.723
+Each warehouse is an inventory organisation, such as Riyadh, Jeddah, Madinah, Tabuk and the Dammam yard.
+
+00:02:44.723 --> 00:02:52.419
+Each is linked to a legal entity, an operating unit and a ledger, so stock movements post to the right books.
+
+00:02:52.419 --> 00:02:57.785
+One special organisation, the item master, is where items are first defined.
+
+00:02:58.685 --> 00:03:05.849
+Inside a warehouse, stock is kept in sub-inventories, such as the main store or the receiving bay.
+
+00:03:05.849 --> 00:03:14.547
+A sub-inventory can use locators, coded by aisle, rack and bin, so the store knows exactly which shelf holds each item.
+
+00:03:15.447 --> 00:03:19.654
+For the shelves, barcode labels can be printed for any items.
+
+00:03:19.654 --> 00:03:26.275
+Pick the items and how many copies of each, and download a file ready for a Zebra label printer.
+
+00:03:26.275 --> 00:03:30.689
+Each label shows the barcode, the description and the item code.
+
+00:03:31.589 --> 00:03:35.410
+When there are many items to create, use item import.
+
+00:03:35.410 --> 00:03:39.951
+Download the template, fill it in a spreadsheet, and upload it.
+
+00:03:39.951 --> 00:03:46.511
+The system validates every row first and shows any errors, and only then imports the items.
+
+00:03:47.411 --> 00:03:51.088
+That is the setup behind every item and warehouse.
+
+00:03:51.088 --> 00:03:57.854
+With it in place, the store team can receive, move and count stock, as the next videos show.
+

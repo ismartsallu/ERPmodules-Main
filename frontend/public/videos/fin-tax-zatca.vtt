@@ -1,0 +1,104 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.026
+In this video we look at how ERP Modules handles tax for a Saudi company.
+
+00:00:05.026 --> 00:00:07.779
+First we set up VAT and withholding tax.
+
+00:00:07.779 --> 00:00:16.591
+Then we prepare e-invoicing with ZATCA, so that every invoice Al Noor Trading issues is reported or cleared as the law requires.
+
+00:00:17.491 --> 00:00:20.103
+Tax codes are the building blocks.
+
+00:00:20.103 --> 00:00:23.406
+Each code is either VAT or withholding tax.
+
+00:00:23.406 --> 00:00:32.164
+VAT codes carry a category, standard, zero rated, exempt or out of scope, which ZATCA needs on every invoice line.
+
+00:00:32.164 --> 00:00:38.002
+For input VAT, the recoverable percentage says how much can be claimed back.
+
+00:00:38.902 --> 00:00:42.346
+Rates are kept separately, with effective dates.
+
+00:00:42.346 --> 00:00:49.665
+The standard VAT code was five percent until the end of June 2020, and fifteen percent from July 2020.
+
+00:00:49.665 --> 00:00:55.979
+Because rates are dated, an old document always keeps the rate that applied on its date.
+
+00:00:56.879 --> 00:01:01.765
+Withholding tax applies when Al Noor pays a supplier outside the Kingdom.
+
+00:01:01.765 --> 00:01:12.273
+The rate depends on the type of service: twenty percent for management fees, fifteen percent for related party technical services, and five percent for rent.
+
+00:01:12.273 --> 00:01:15.285
+Payables deducts it when the invoice is paid.
+
+00:01:16.185 --> 00:01:19.872
+The tax calculator is a quick way to check the setup.
+
+00:01:19.872 --> 00:01:25.924
+Pick a tax code, a date and an amount, and say whether the amount already includes VAT.
+
+00:01:25.924 --> 00:01:32.672
+Calculate then shows the net amount, the tax and the gross, using the rate in force on that date.
+
+00:01:33.572 --> 00:01:36.010
+Each customer has an e-invoice kind.
+
+00:01:36.010 --> 00:01:42.512
+Businesses with a VAT number get standard tax invoices, which ZATCA clears before they are sent.
+
+00:01:42.512 --> 00:01:50.233
+Walk-in consumers like this one get simplified invoices, which must be reported to ZATCA within twenty four hours.
+
+00:01:51.133 --> 00:01:56.197
+ZATCA setup holds the seller details for phase two, known as FATOORA.
+
+00:01:56.197 --> 00:02:01.775
+The name, VAT number and commercial registration come from the legal entity.
+
+00:02:01.775 --> 00:02:05.371
+You add the Arabic name and the national address.
+
+00:02:05.371 --> 00:02:08.380
+A switch turns e-invoicing on at go-live.
+
+00:02:08.380 --> 00:02:11.389
+Until then, invoices complete without it.
+
+00:02:12.289 --> 00:02:17.632
+Invoices are signed by an EGS unit, a device registered with ZATCA for each branch.
+
+00:02:17.632 --> 00:02:19.821
+The Riyadh unit here is still new.
+
+00:02:19.821 --> 00:02:26.065
+Onboarding takes a one time password from the FATOORA portal and gets the device its certificate.
+
+00:02:26.065 --> 00:02:31.215
+The table then tracks when the certificate expires and the last invoice counter.
+
+00:02:32.115 --> 00:02:42.323
+Once e-invoicing is on, every completed invoice and memo appears in the e-invoice documents log, with its counter, its ZATCA status and any warnings.
+
+00:02:42.323 --> 00:02:48.351
+The counter at the top flags simplified invoices close to the twenty four hour deadline.
+
+00:02:48.351 --> 00:02:53.216
+The list is empty here, because the demo company has not gone live yet.
+
+00:02:54.116 --> 00:02:55.557
+That is the tax setup.
+
+00:02:55.557 --> 00:03:02.959
+Every invoice posts its VAT to the input and output VAT accounts in the general ledger, ready for the VAT return.
+
+00:03:02.959 --> 00:03:08.592
+The month end close video shows how the ledger is checked before the period is closed.
+
